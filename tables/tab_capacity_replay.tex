@@ -1,0 +1,50 @@
+\begin{table}[tbp]
+\centering
+\caption{County policies replayed with the capacity scale known before the season}
+\label{tab:capacity-replay}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{1.9cm} L{0.85cm} *{5}{Y} R{1.1cm}}
+\toprule
+Setting & Spend & Learned's gain, Stage~1's test scenarios & Learned's gain, fresh scenarios & Hotspot rule's gain, Stage~1's test scenarios & Learned minus calendar-only, fresh & Learned minus volume-only, fresh & Reading \\
+\midrule
+Independent, half budget & 25\% & 5.9 (5.9) & 6.1 (6.0) & $-$0.7 ($-$0.8) & 5.8 (5.8) & 6.2 (6.1) & -- \\
+ &  & \ivl{[5.3, 6.5]} & \ivl{[5.5, 6.8]} & \ivl{[$-$1.9, 0.5]} & \ivl{[5.1, 6.6]} & \ivl{[5.5, 6.9]} &  \\[1pt]
+ & 50\% & 11.7 (11.8) & 12.2 (12.0) & 0.6 (0.6) & 11.7 (11.5) & 12.4 (12.2) & \textit{a} (\textit{a}) \\
+ &  & \ivl{[10.5, 12.9]} & \ivl{[10.9, 13.5]} & \ivl{[$-$1.5, 2.6]} & \ivl{[10.1, 13.3]} & \ivl{[11.1, 13.7]} &  \\[1pt]
+ & 75\% & 17.6 (17.7) & 18.3 (18.0) & 1.8 (2.0) & 18.7 (18.5) & 18.6 (18.3) & -- \\
+ &  & \ivl{[15.8, 19.4]} & \ivl{[16.4, 20.3]} & \ivl{[$-$1.3, 4.8]} & \ivl{[16.8, 20.8]} & \ivl{[16.6, 20.6]} &  \\[1pt]
+ & Full & 19.2 (18.9) & 22.0 (22.1) & 3.6 (3.6) & 23.8 (23.9) & 22.3 (22.4) & \textit{a} (\textit{a}) \\
+ &  & \ivl{[16.5, 22.2]} & \ivl{[18.9, 25.3]} & \ivl{[0.3, 6.8]} & \ivl{[21.5, 26.2]} & \ivl{[19.3, 25.6]} &  \\[1pt]
+Sparse links, half budget & 25\% & $-$3.3 ($-$3.2) & $-$3.7 ($-$3.7) & $-$18.8 ($-$18.3) & $-$0.8 ($-$0.8) & 4.2 (4.1) & -- \\
+ &  & \ivl{[$-$5.4, $-$1.3]} & \ivl{[$-$5.7, $-$1.7]} & \ivl{[$-$21.8, $-$15.6]} & \ivl{[$-$2.5, 0.9]} & \ivl{[3.1, 5.3]} &  \\[1pt]
+ & 50\% & 4.9 (5.1) & 5.7 (5.7) & $-$20.1 ($-$19.8) & 7.5 (7.4) & 9.5 (9.5) & \textit{a} (\textit{a}) \\
+ &  & \ivl{[2.3, 7.7]} & \ivl{[3.1, 8.5]} & \ivl{[$-$23.6, $-$16.5]} & \ivl{[4.7, 10.4]} & \ivl{[6.8, 12.4]} &  \\[1pt]
+ & 75\% & 15.1 (15.3) & 15.4 (15.4) & $-$13.4 ($-$13.1) & 15.6 (15.6) & 15.6 (15.6) & -- \\
+ &  & \ivl{[11.6, 19.1]} & \ivl{[11.6, 19.6]} & \ivl{[$-$17.1, $-$9.4]} & \ivl{[11.8, 19.8]} & \ivl{[11.8, 19.7]} &  \\[1pt]
+ & Full & 13.3 (13.2) & 13.6 (13.7) & 2.3 (2.3) & -- & -- & \textit{b} (\textit{b}) \\
+ &  & \ivl{[9.8, 16.9]} & \ivl{[10.2, 17.4]} & \ivl{[$-$1.5, 6.2]} &  &  &  \\[1pt]
+Travelling wave & 25\% & 25.3 (25.4) & 21.8 (21.6) & $-$56.2 ($-$56.4) & 22.5 (22.3) & 22.5 (22.3) & -- \\
+ &  & \ivl{[21.4, 29.0]} & \ivl{[18.3, 25.2]} & \ivl{[$-$66.1, $-$46.8]} & \ivl{[19.1, 25.9]} & \ivl{[19.1, 25.9]} &  \\[1pt]
+ & 50\% & 23.6 (23.9) & 24.1 (23.9) & $-$58.8 ($-$58.9) & 24.9 (24.7) & 24.9 (24.7) & \textit{a} (\textit{a}) \\
+ &  & \ivl{[19.2, 27.4]} & \ivl{[19.7, 28.5]} & \ivl{[$-$70.4, $-$47.7]} & \ivl{[20.5, 29.2]} & \ivl{[20.5, 29.2]} &  \\[1pt]
+ & 75\% & 19.5 (19.4) & 16.2 (16.0) & $-$51.7 ($-$51.8) & 16.0 (15.8) & 16.0 (15.8) & -- \\
+ &  & \ivl{[16.0, 22.7]} & \ivl{[13.9, 18.6]} & \ivl{[$-$64.2, $-$39.8]} & \ivl{[13.6, 18.4]} & \ivl{[13.6, 18.4]} &  \\[1pt]
+ & Full & 0.5 (0.6) & $-$0.2 ($-$0.2) & $-$44.6 ($-$44.5) & 1.0 (--) & -- & \textit{b} (\textit{b}) \\
+ &  & \ivl{[$-$0.3, 1.7]} & \ivl{[$-$0.9, 0.5]} & \ivl{[$-$53.6, $-$35.9]} & \ivl{[0.2, 1.8]} &  &  \\[1pt]
+Synchronized & 25\% & 9.6 (9.6) & 8.3 (8.4) & $-$15.5 ($-$15.4) & 9.5 (9.6) & 10.1 (10.2) & -- \\
+ &  & \ivl{[7.8, 11.4]} & \ivl{[6.8, 10.1]} & \ivl{[$-$18.8, $-$12.5]} & \ivl{[7.7, 11.4]} & \ivl{[8.1, 12.1]} &  \\[1pt]
+ & 50\% & 19.7 (19.7) & 14.6 (14.7) & $-$21.5 ($-$21.6) & 15.2 (15.3) & 15.4 (15.5) & \textit{a} (\textit{a}) \\
+ &  & \ivl{[14.6, 24.6]} & \ivl{[10.3, 19.6]} & \ivl{[$-$27.2, $-$16.6]} & \ivl{[10.7, 20.2]} & \ivl{[10.9, 20.5]} &  \\[1pt]
+ & 75\% & 16.6 (16.7) & 18.6 (18.8) & $-$22.5 ($-$22.7) & 18.2 (18.4) & 18.2 (18.4) & -- \\
+ &  & \ivl{[13.3, 18.7]} & \ivl{[14.9, 22.4]} & \ivl{[$-$29.6, $-$16.5]} & \ivl{[14.5, 22.1]} & \ivl{[14.5, 22.1]} &  \\[1pt]
+ & Full & 4.2 (4.3) & 5.0 (5.1) & $-$13.5 ($-$13.6) & 4.7 (4.8) & 4.7 (4.8) & \textit{a} (\textit{a}) \\
+ &  & \ivl{[1.7, 6.6]} & \ivl{[3.9, 6.1]} & \ivl{[$-$16.4, $-$10.5]} & \ivl{[3.6, 5.8]} & \ivl{[3.6, 5.9]} &  \\[1pt]
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item Infections averted per 1,000 people compared with the best fixed schedule at the same spend, with the county learned policies, both controls and the daily hotspot rules replayed with the capacity scale known before the season; in parentheses as registered. Second line: 95\% interval of the replayed reading, from the paired resamples as registered. Every replayed policy is the registered one, frozen: the networks, and the checkpoints and seeds selected on validation, as registered, and the rules as tuned. The fixed, scenario-known and day-14 schedules and the classes on the learned menu use only the day's capacity and do not change. Stage~1's test scenarios: the comparison of Part~2 (the full budget as in Part~2); fresh scenarios: Part~3's, each mixture fixed on Stage~1's test bank. Reading, at the primary spends on the fresh scenarios: \textit{a}, ahead of the fixed class and both controls, information including the reports' contents; \textit{b}, not read. Replayed with the registered scale, every policy reproduces its registered scores. The pre-season scale changed a median 10\% of the learned policies' weekly decisions on Stage~1's test scenarios (at most 63\%); 379 of the 1,050 tuned rules on the county map kept every daily budget.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

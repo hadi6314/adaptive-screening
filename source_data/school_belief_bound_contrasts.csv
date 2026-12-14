@@ -1,0 +1,27 @@
+regime,quantity,mean,ci95_low,ci95_high,n_paths,n_scenarios,note
+school_1000,loss: tuned rule,0.846646490490034,0.8018868733739607,0.8914061076061074,200,100,"expected loss in the belief model, same 200 paths"
+school_1000,loss: static plan,0.8665750334603676,0.82594489779075,0.9072051691299852,200,100,
+school_1000,loss: scenario-known calendar,0.8144996218293482,0.7704677254587079,0.8585315181999885,200,100,"per-scenario mean-field calendar, fixed in advance"
+school_1000,lower bound,0.7460472861088104,0.6958444299344906,0.7962501422831303,200,100,hindsight with the continuation penalty
+school_1000,rule - bound,0.09532460747582885,0.08554906762791138,0.10510014732374633,200,100,"room below the rule (penalized objectives, paired)"
+school_1000,static - bound,0.11935279639768392,0.10564009477571606,0.13306549801965178,200,100,
+school_1000,scenario-known calendar - bound,0.06102247918273036,0.0523127958682411,0.06973216249721963,200,100,
+school_1000,static - rule,0.024028188921855077,0.01575447495794021,0.032301902885769944,200,100,what the rule gains
+school_1000,rule - scenario-known calendar,0.03430212829309849,0.026576772333414014,0.042027484252782965,200,100,
+school_1000,static - scenario-known calendar,0.05833031721495357,0.04845802806139492,0.06820260636851222,200,100,"value of knowing the scenario, fixed calendars"
+school_1000,rule's share of (static - bound),0.2013207033858936,0.1425701192210975,0.25109459315953825,200,100,"ratio of means, scenario bootstrap"
+school_1000,rule's share of (static - scenario-known calendar),0.4119331090435971,0.2996827429882813,0.5152377623888478,200,100,as the large-population 'share captured'
+school_1000,scenario-known calendar's share of (rule - bound),0.35984547118954957,0.291945025861538,0.4236149466343654,200,100,
+school_1000_wide_surge,loss: tuned rule,0.6307018926364332,0.6047531161496307,0.6566506691232357,200,100,"expected loss in the belief model, same 200 paths"
+school_1000_wide_surge,loss: static plan,0.6938028663623202,0.6645072329351522,0.7230984997894883,200,100,
+school_1000_wide_surge,loss: scenario-known calendar,0.5762377803910611,0.5441186181243104,0.6083569426578118,200,100,"per-scenario mean-field calendar, fixed in advance"
+school_1000_wide_surge,lower bound,0.5072869934482866,0.4777711400913548,0.5368028468052185,200,100,hindsight with the continuation penalty
+school_1000_wide_surge,rule - bound,0.12480236265470424,0.11636151481956021,0.13324321048984827,200,100,"room below the rule (penalized objectives, paired)"
+school_1000_wide_surge,static - bound,0.1861391251281866,0.17316047706827722,0.19911777318809595,200,100,
+school_1000_wide_surge,scenario-known calendar - bound,0.06926832396330912,0.06011607737319076,0.07842057055342748,200,100,
+school_1000_wide_surge,static - rule,0.061336762473482374,0.051211461336737533,0.07146206361022722,200,100,what the rule gains
+school_1000_wide_surge,rule - scenario-known calendar,0.055534038691395116,0.04655174705069447,0.06451633033209576,200,100,
+school_1000_wide_surge,static - scenario-known calendar,0.1168708011648775,0.10299195867798813,0.13074964365176686,200,100,"value of knowing the scenario, fixed calendars"
+school_1000_wide_surge,rule's share of (static - bound),0.32952106351226373,0.2895360354570809,0.3705933692118972,200,100,"ratio of means, scenario bootstrap"
+school_1000_wide_surge,rule's share of (static - scenario-known calendar),0.5248253786414152,0.47288731412196555,0.5775362379053518,200,100,as the large-population 'share captured'
+school_1000_wide_surge,scenario-known calendar's share of (rule - bound),0.4449758603131849,0.38090611012785497,0.5094813300709787,200,100,

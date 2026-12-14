@@ -1,0 +1,49 @@
+\begin{table}[tbp]
+\centering
+\caption{Learned policies by training seed: share of the ceiling}
+\label{tab:learned-seeds}
+\footnotesize
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{4.6cm} L{2.6cm} *{3}{Y}}
+\toprule
+Setting & Spend & Seed 0 & Seed 1 & Seed 2 \\
+\midrule
+\multicolumn{5}{l}{\textit{Single site}} \\
+Base setting & 4 tests & 86\% & 85\% & 86\% \\
+Base setting & 6 tests & 86\% & 85\% & 89\% \\
+Base setting & 8 tests & 79\% & 79\% & 82\% \\
+Base setting & 16 tests & 33\% & 37\% & 37\% \\
+Results after 4 days & 8 tests & 87\% & 86\% & 89\% \\
+Results after 4 days & 12 tests & 86\% & 84\% & 85\% \\
+Results after 4 days & 16 tests & 85\% & 80\% & 79\% \\
+Test sensitivity 0.5 & 4 tests & 83\% & 79\% & 68\% \\
+Test sensitivity 0.5 & 6 tests & 85\% & 87\% & 87\% \\
+Test sensitivity 0.5 & 8 tests & 87\% & 87\% & 90\% \\
+Transmission $\pm$90\% (control) & 6 tests & 93\% & 94\% & 92\% \\
+Transmission $\pm$90\% (control) & 8 tests & 95\% & 95\% & 96\% \\
+Transmission $\pm$90\% (control) & 16 tests & 68\% & 69\% & 71\% \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Allocation, ten counties}} \\
+Independent, half budget & 25\% of capacity & 27\% & 25\% & 25\% \\
+Independent, half budget & 50\% of capacity & 34\% & 32\% & 32\% \\
+Independent, half budget & 75\% of capacity & 40\% & 37\% & 37\% \\
+Independent, half budget & Full budget & 38\% & 7\% & $-$13\% \\
+Sparse links, half budget & 25\% of capacity & $-$4\% & 3\% & 4\% \\
+Sparse links, half budget & 50\% of capacity & 7\% & 10\% & 12\% \\
+Sparse links, half budget & 75\% of capacity & 9\% & 21\% & 20\% \\
+Sparse links, half budget & Full budget & not reached & not reached & 19\% \\
+Travelling wave & 25\% of capacity & 65\% & 60\% & 58\% \\
+Travelling wave & 50\% of capacity & 51\% & 47\% & 48\% \\
+Travelling wave & 75\% of capacity & 46\% & 48\% & 46\% \\
+Travelling wave & Full budget & $-$6\% & not reached & 3\% \\
+Synchronized & 25\% of capacity & 15\% & 19\% & 21\% \\
+Synchronized & 50\% of capacity & 39\% & 45\% & 44\% \\
+Synchronized & 75\% of capacity & 69\% & 66\% & 69\% \\
+Synchronized & Full budget & 24\% & 35\% & not reached \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Each seed's own policies at every price form its frontier, read at the same spends as the validation-selected class. Not reached: that seed's frontier does not reach the spend.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

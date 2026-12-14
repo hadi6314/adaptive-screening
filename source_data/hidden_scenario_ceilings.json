@@ -1,0 +1,213 @@
+{
+ "options": {
+  "workers": 2,
+  "scenarios": 100,
+  "regimes": "import_surge,wide_transmission,base,tight_budget",
+  "seed": 20261204
+ },
+ "numpy": "2.5.1",
+ "import_surge": {
+  "population": 178793,
+  "n_scenarios": 100,
+  "n_variants": 1100,
+  "surge_weeks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "mf": {
+   "static_weekly": 0.9064090189932847,
+   "static_calendar": 0.9009865474919644,
+   "no_reaction": 0.8693495339914441,
+   "contingency": 0.7996114668869002,
+   "scenario_known": 0.7977552841537857
+  },
+  "foresight_gap_mf": {
+   "mean": 0.0018561827331145917,
+   "ci95": [
+    0.0017500973949376548,
+    0.00196486048717339
+   ]
+  },
+  "search": {
+   "variants_where_contingency_beat_known_search": 64,
+   "max_improvement": 0.0018223787462405272,
+   "reveal_two_days_after_start": 0.01818181818181818,
+   "screens": {
+    "contingency": 19.547272727272727,
+    "no_reaction": 21.68,
+    "scenario_known": 19.43090909090909
+   }
+  },
+  "ceilings_mf": {
+   "scenario_known": 0.10323126333817867,
+   "surge_timing_hidden": 0.10137508060506417,
+   "no_reaction": 0.031637013500520283
+  },
+  "stochastic": {
+   "static_weekly": {
+    "mean": 0.9063373121983512,
+    "vs_static_weekly": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "static_calendar": {
+    "mean": 0.9010217077733759,
+    "vs_static_weekly": {
+     "mean": -0.005315604424975389,
+     "ci95": [
+      -0.0057250578598316325,
+      -0.00490098185497706
+     ]
+    }
+   },
+   "rule": {
+    "mean": 0.8472720705987605,
+    "vs_static_weekly": {
+     "mean": -0.05906524159959062,
+     "ci95": [
+      -0.061681401429111625,
+      -0.05650083661288149
+     ]
+    }
+   },
+   "no_reaction": {
+    "mean": 0.8693490358852825,
+    "vs_static_weekly": {
+     "mean": -0.036988276313068724,
+     "ci95": [
+      -0.0438965701684898,
+      -0.03088765456163314
+     ]
+    }
+   },
+   "contingency": {
+    "mean": 0.7995174128371537,
+    "vs_static_weekly": {
+     "mean": -0.1068198993611974,
+     "ci95": [
+      -0.11174267875100773,
+      -0.1021767753716087
+     ]
+    }
+   },
+   "scenario_known": {
+    "mean": 0.797847526048966,
+    "vs_static_weekly": {
+     "mean": -0.10848978614938508,
+     "ci95": [
+      -0.11348959355629797,
+      -0.10398063663734991
+     ]
+    }
+   },
+   "contingency_minus_scenario_known": {
+    "mean": 0.0016698867881876933,
+    "ci95": [
+     0.0014300015986762529,
+     0.0019186289227833301
+    ]
+   }
+  },
+  "rule_share": {
+   "of_scenario_known_ceiling": 0.5209601498772903,
+   "of_surge_timing_hidden_ceiling": 0.5295306687109906
+  },
+  "learning_delay_mf": {
+   "7": {
+    "loss": 0.8009500539956889,
+    "share_of_scenario_known_ceiling": 0.9690523031628772
+   },
+   "14": {
+    "loss": 0.8022420649528048,
+    "share_of_scenario_known_ceiling": 0.9565366086403427
+   },
+   "28": {
+    "loss": 0.8059720981256122,
+    "share_of_scenario_known_ceiling": 0.9204038223875187
+   }
+  }
+ },
+ "wide_transmission": {
+  "population": 178793,
+  "n_scenarios": 100,
+  "mf": {
+   "static_calendar": 0.5744010992182578,
+   "scenario_known": 0.49773773192223414
+  },
+  "ceiling_mf": 0.07666336729602363,
+  "learning_delay_mf": {
+   "7": {
+    "loss": 0.49937914194183675,
+    "share_of_scenario_known_ceiling": 0.9785893826804586
+   },
+   "14": {
+    "loss": 0.502110682240801,
+    "share_of_scenario_known_ceiling": 0.9429590628118196
+   },
+   "28": {
+    "loss": 0.5095351557948566,
+    "share_of_scenario_known_ceiling": 0.8461139356549707
+   }
+  }
+ },
+ "base": {
+  "population": 178793,
+  "n_scenarios": 100,
+  "mf": {
+   "static_calendar": 0.8330130904733356,
+   "scenario_known": 0.806954560837623
+  },
+  "ceiling_mf": 0.026058529635712646,
+  "learning_delay_mf": {
+   "7": {
+    "loss": 0.8080456317985301,
+    "share_of_scenario_known_ceiling": 0.9581299875257806
+   },
+   "14": {
+    "loss": 0.8088480106987679,
+    "share_of_scenario_known_ceiling": 0.927338576365798
+   },
+   "28": {
+    "loss": 0.8111594078441589,
+    "share_of_scenario_known_ceiling": 0.838638362742722
+   }
+  }
+ },
+ "tight_budget": {
+  "population": 178793,
+  "n_scenarios": 100,
+  "mf": {
+   "static_calendar": 0.890298976171798,
+   "scenario_known": 0.8683706902761419
+  },
+  "ceiling_mf": 0.021928285895656097,
+  "learning_delay_mf": {
+   "7": {
+    "loss": 0.8802563208805867,
+    "share_of_scenario_known_ceiling": 0.4579772144069271
+   },
+   "14": {
+    "loss": 0.8819604079871511,
+    "share_of_scenario_known_ceiling": 0.3802653898405566
+   },
+   "28": {
+    "loss": 0.8825761376577155,
+    "share_of_scenario_known_ceiling": 0.35218614673445
+   }
+  }
+ },
+ "seconds": 1523.3016166687012
+}

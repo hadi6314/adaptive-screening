@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\centering
+\caption{School size (1,000 people): the belief-state relaxation as a benchmark}
+\label{tab:school-bound}
+\footnotesize
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{7.6cm} *{2}{Y}}
+\toprule
+ & School setting & Wide transmission range and surges \\
+\midrule
+Best fixed weekly plan & 0.867 & 0.694 \\
+Tuned threshold rule & 0.847 & 0.631 \\
+Calendar fixed per scenario (scenario known, mean-field optimal) & 0.814 & 0.576 \\
+\textbf{Belief-state relaxation, inner minima by local search (heuristic benchmark)} & 0.746 & 0.507 \\
+\midrule
+Rule minus benchmark & 0.095 [0.086, 0.105] & 0.125 [0.116, 0.133] \\
+Rule's gain over the fixed plan & 0.024 [0.016, 0.032] & 0.061 [0.051, 0.071] \\
+Rule's share of (fixed plan minus benchmark) & 20\% [14, 25] & 33\% [29, 37] \\
+Scenario-known calendar's share of (rule minus benchmark) & 36\% [29, 42] & 44\% [38, 51] \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Mean balanced loss in the belief model on 100 test scenarios $\times$ 2 paths of fixed uniforms; contrasts use the penalized objectives, paired by path; 95\% intervals clustered by scenario. The benchmark takes each path's inner minimum by local search, which can stop above the minimum, so it estimates the information-relaxation bound of Theorem~\ref{thm:belief} from above and is not a certified lower bound. Perfect monitoring, which screens the whole roster whenever anyone is infectious, scores 0.475 (0.438 to 0.515) and 0.492 (0.465 to 0.518) in the individual-level simulator (100 scenarios $\times$ 16 replicates).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

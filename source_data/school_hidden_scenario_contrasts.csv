@@ -1,0 +1,59 @@
+regime,design,quantity,mean,ci_lo,ci_hi
+school_1000,level hidden,static,0.8685164466153,0.8284913779655108,0.9085415152650893
+school_1000,level hidden,rule,0.849332349777685,0.8056481950451084,0.8930165045102616
+school_1000,level hidden,hidden-part-blind MF calendar,0.8255151400689091,0.7819611379924444,0.8690691421453739
+school_1000,level hidden,bound,0.7385401973790127,0.6893770539874909,0.7877033407705344
+school_1000,level hidden,"rule - bound (penalized, paired)",0.10387148339270098,0.09511222568952744,0.11263074109587452
+school_1000,level hidden,"static - bound (penalized, paired)",0.1302279819795711,0.11764985684882251,0.1428061071103197
+school_1000,level hidden,rule's share of (static - bound),0.20238736856879733,0.1523732319295821,0.24574728222392014
+school_1000,level hidden,"MF calendar - rule (unpenalized, paired)",-0.023817209708775985,-0.035394319656038446,-0.012240099761513523
+school_1000,level hidden,penalty along the rule (cost - objective),0.006920669005971523,-0.0009515184909010908,0.014792856502844136
+school_1000,level hidden,MF: blind calendar - known calendar,0.00737573319455279,0.006960055816996153,0.007791410572109428
+school_1000,"level revealed, same design",static,0.8690995507163095,0.8294711774562034,0.9087279239764157
+school_1000,"level revealed, same design",rule,0.8491037138786104,0.8054665753226132,0.8927408524346075
+school_1000,"level revealed, same design",level-known MF calendar,0.8141381415898019,0.7709814218961553,0.8572948612834486
+school_1000,"level revealed, same design",bound,0.7488891572382306,0.6993314090618808,0.7984469054145803
+school_1000,"level revealed, same design","rule - bound (penalized, paired)",0.09483080319394567,0.08593416371369417,0.10372744267419717
+school_1000,hidden minus revealed (same paths),bound,-0.010348959859218047,-0.01278020972522492,-0.007917709993211173
+school_1000,hidden minus revealed (same paths),"rule (sanity: same policy, same design)",0.0002286358990748058,-0.002405066235501654,0.002862338033651266
+school_1000,hidden minus revealed (same paths),static (sanity),-0.0005831041010093934,-0.0029991127226337132,0.0018329045206149262
+school_1000,"revealed run (continuous level, PR #4)",static,0.8665750334603676,0.82594489779075,0.9072051691299852
+school_1000,"revealed run (continuous level, PR #4)",rule,0.846646490490034,0.8018868733739607,0.8914061076061074
+school_1000,"revealed run (continuous level, PR #4)",bound,0.7460472861088104,0.6958444299344906,0.7962501422831303
+school_1000,"revealed run (continuous level, PR #4)","rule - bound (penalized, paired)",0.09532460747582885,0.08554906762791138,0.10510014732374633
+school_1000,"revealed run (continuous level, PR #4)","static - bound (penalized, paired)",0.11935279639768392,0.10564009477571606,0.13306549801965178
+school_1000,"revealed run (continuous level, PR #4)",rule's share of (static - bound),0.2013207033858936,0.1425701192210975,0.25109459315953825
+school_1000_wide_surge,level hidden (week known),static,0.682938408516738,0.6601371302227106,0.7057396868107655
+school_1000_wide_surge,level hidden (week known),rule,0.623384366788912,0.6029106552430332,0.6438580783347907
+school_1000_wide_surge,level hidden (week known),hidden-part-blind MF calendar,0.6336900956344931,0.6121079517073844,0.6552722395616017
+school_1000_wide_surge,level hidden (week known),bound,0.37539379221426455,0.3489083054326659,0.40187927899586323
+school_1000_wide_surge,level hidden (week known),"rule - bound (penalized, paired)",0.23995650097637847,0.22453991853944913,0.25537308341330783
+school_1000_wide_surge,level hidden (week known),"static - bound (penalized, paired)",0.3021110913565987,0.28659509966603514,0.31762708304716225
+school_1000_wide_surge,level hidden (week known),rule's share of (static - bound),0.20573422214034406,0.1728559400030184,0.23813173326997544
+school_1000_wide_surge,level hidden (week known),"MF calendar - rule (unpenalized, paired)",0.010305728845581048,-0.0028137081723495737,0.02342516586351167
+school_1000_wide_surge,level hidden (week known),penalty along the rule (cost - objective),0.00803407359826904,-0.010023426255336016,0.026091573451874094
+school_1000_wide_surge,level hidden (week known),MF: blind calendar - known calendar,0.06537612150082535,0.0636126137578584,0.0671396292437923
+school_1000_wide_surge,week hidden (level known),static,0.6976724958551469,0.6673824196996692,0.7279625720106246
+school_1000_wide_surge,week hidden (level known),rule,0.6279522788344276,0.6022881591951015,0.6536163984737537
+school_1000_wide_surge,week hidden (level known),hidden-part-blind MF calendar,0.6237553414291317,0.589678066549443,0.6578326163088204
+school_1000_wide_surge,week hidden (level known),bound,0.4787119028048146,0.450780685505919,0.5066431201037103
+school_1000_wide_surge,week hidden (level known),"rule - bound (penalized, paired)",0.14953997027948762,0.14133064776069343,0.15774929279828181
+school_1000_wide_surge,week hidden (level known),"static - bound (penalized, paired)",0.22059540339107472,0.20645975547955078,0.23473105130259866
+school_1000_wide_surge,week hidden (level known),rule's share of (static - bound),0.3221074964359934,0.28189818694938484,0.3636536820243436
+school_1000_wide_surge,week hidden (level known),"MF calendar - rule (unpenalized, paired)",-0.004196937405295903,-0.017708784737250398,0.009314909926658593
+school_1000_wide_surge,week hidden (level known),penalty along the rule (cost - objective),-0.00029959424987467453,-0.0051722430510648155,0.004573054551315467
+school_1000_wide_surge,week hidden (level known),MF: blind calendar - known calendar,0.04248376543363087,0.040565178659703945,0.04440235220755779
+school_1000_wide_surge,revealed run (PR #5),static,0.6938028663623202,0.6645072329351522,0.7230984997894883
+school_1000_wide_surge,revealed run (PR #5),rule,0.6307018926364332,0.6047531161496307,0.6566506691232357
+school_1000_wide_surge,revealed run (PR #5),bound,0.5072869934482866,0.4777711400913548,0.5368028468052185
+school_1000_wide_surge,revealed run (PR #5),"rule - bound (penalized, paired)",0.12480236265470424,0.11636151481956021,0.13324321048984827
+school_1000_wide_surge,revealed run (PR #5),"static - bound (penalized, paired)",0.1861391251281866,0.17316047706827722,0.19911777318809595
+school_1000_wide_surge,revealed run (PR #5),rule's share of (static - bound),0.32952106351226373,0.2895360354570809,0.3705933692118972
+school_1000_wide_surge,level hidden minus revealed run (scenario-paired),bound,-0.13189320123402212,-0.15139168012229479,-0.11239472234574945
+school_1000_wide_surge,level hidden minus revealed run (scenario-paired),rule,-0.0073175258475211245,-0.025606915074344015,0.010971863379301765
+school_1000_wide_surge,level hidden minus revealed run (scenario-paired),static,-0.010864457845582078,-0.03163399959563219,0.009905083904468037
+school_1000_wide_surge,level hidden minus revealed run (scenario-paired),room,0.11515413832167422,0.10053073762402281,0.12977753901932562
+school_1000_wide_surge,week hidden minus revealed run (scenario-paired),bound,-0.028575090643471985,-0.03386318363969048,-0.023286997647253494
+school_1000_wide_surge,week hidden minus revealed run (scenario-paired),rule,-0.0027496138020055567,-0.010117092164302713,0.004617864560291601
+school_1000_wide_surge,week hidden minus revealed run (scenario-paired),static,0.003869629492826598,-0.004155622376203523,0.01189488136185672
+school_1000_wide_surge,week hidden minus revealed run (scenario-paired),room,0.024737607624783386,0.017868404287833154,0.031606810961733615

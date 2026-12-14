@@ -1,0 +1,25 @@
+\begin{table}[tbp]
+\centering
+\caption{How the learned allocation policies adapt (exploratory, 0.04 per test)}
+\label{tab:adaptation}
+\footnotesize
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{3.2cm} L{1.8cm} *{5}{Y}}
+\toprule
+Setting & Policy & Tests per person & Infections per 1,000 & Test share follows epidemic share (slope) & Season tests, SD & Season tests vs severity (rank correlation) \\
+\midrule
+Independent, half budget & learned & 0.99 & 501.6 & 0.59 & 0.015 & $-$0.17 \\
+Independent, half budget & fixed schedule & 0.99 & 522.4 & 0.00 & 0.016 & $-$0.36 \\
+Sparse links, half budget & learned & 0.99 & 435.7 & 0.17 & 0.015 & $-$0.17 \\
+Sparse links, half budget & fixed schedule & 0.99 & 448.9 & 0.00 & 0.015 & $-$0.18 \\
+Travelling wave & learned & 1.64 & 289.9 & 0.01 & 0.338 & 0.93 \\
+Travelling wave & fixed schedule & 1.87 & 288.3 & 0.00 & 0.051 & $-$0.09 \\
+Synchronized & learned & 1.45 & 410.2 & 0.30 & 0.506 & 0.95 \\
+Synchronized & fixed schedule & 1.82 & 406.0 & 0.07 & 0.048 & $-$0.01 \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item The validation-selected learned policy and Stage~1's fixed schedule at 0.04 per test, simulated on the 100 test scenarios with 4 replicates each. Slope: for each week and county, the deviation of the county's share of that week's tests from its average across seasons, regressed on the deviation of its share of the people exposed or infectious at the week's start (pooled; 0 for a schedule that sends tests to the same counties in every season). Severity: the infections the fixed schedule leaves in that scenario. Not pre-registered.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

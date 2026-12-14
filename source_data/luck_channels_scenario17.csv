@@ -1,0 +1,14 @@
+calendar,noise,mean_cost,se
+rule calendar (as realized on the pilot path),pilot path,0.613242673361557,0.0
+rule calendar (as realized on the pilot path),fresh paths,0.6537297936630504,0.006122472816393764
+rule calendar (as realized on the pilot path),keep pilot TP+FP draws,0.6669693148441646,0.006299661038213828
+rule calendar (as realized on the pilot path),keep pilot departure draws,0.620649392521592,0.0033872167484832395
+hindsight calendar,pilot path,0.41064579558965886,0.0
+hindsight calendar,fresh paths,3.7536103637052216,0.3226129854279734
+hindsight calendar,keep pilot TP+FP draws,2.8770977117058134,0.29410958745581955
+hindsight calendar,keep pilot departure draws,1.4459706285918343,0.15435223166291373
+static,pilot path,0.6722665050277935,0.0
+static,fresh paths,0.7028357422744038,0.004795451598879803
+static,keep pilot TP+FP draws,0.692337706504444,0.0023582544000397545
+static,keep pilot departure draws,0.6757806766858432,0.0037130369893464675
+rule (policy),fresh paths,0.6389434690459781,0.00576304901909968

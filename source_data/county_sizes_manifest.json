@@ -1,0 +1,135 @@
+{
+  "canonical_inputs_sha256": "e01a513db89de838a65ae87b34a8918f14eab1b1b9f947f710e281c1cf0045a2",
+  "invariant_checks": {
+    "all_job_linkage_count_diagonal_zero": true,
+    "all_job_linkage_counts_nonnegative": true,
+    "all_membership_schools_geocoded": true,
+    "all_membership_schools_in_directory": true,
+    "excluded_not_reported_membership_school_ids": [
+      "370035503306",
+      "370126003130",
+      "370268002196",
+      "370393002049"
+    ],
+    "excluded_not_reported_selected_county_school_ids": [
+      "370035503306",
+      "370126003130"
+    ],
+    "membership_nonnegative": true,
+    "membership_school_ids_unique": true,
+    "north_carolina_directory_school_count": 2725,
+    "north_carolina_membership_total_row_count": 2664,
+    "north_carolina_membership_usable_total_count": 2660,
+    "selected_membership_school_count": 510,
+    "structural_influence_rows_stochastic_or_zero": true,
+    "zero_off_diagonal_job_linkage_counties": []
+  },
+  "lodes_geography_audit": {
+    "aggregation_method": "official_crosswalk_tabblk2020_to_cty",
+    "county_prefix_differences": [
+      {
+        "block_geocode": "370210023031023",
+        "crosswalk_county_fips": "37089",
+        "prefix_county_fips": "37021"
+      },
+      {
+        "block_geocode": "370570603021003",
+        "crosswalk_county_fips": "37067",
+        "prefix_county_fips": "37057"
+      },
+      {
+        "block_geocode": "370899306002011",
+        "crosswalk_county_fips": "37021",
+        "prefix_county_fips": "37089"
+      },
+      {
+        "block_geocode": "371510316021001",
+        "crosswalk_county_fips": "37081",
+        "prefix_county_fips": "37151"
+      }
+    ],
+    "county_prefix_match_count": 179002,
+    "county_prefix_mismatch_count": 4,
+    "crosswalk_createdate": "20251202",
+    "crosswalk_duplicate_block_count": 0,
+    "crosswalk_matched_od_geocode_count": 179006,
+    "crosswalk_missing_od_geocode_count": 0,
+    "crosswalk_row_count": 236638,
+    "od_distinct_block_geocode_count": 179006,
+    "od_row_count": 3786656
+  },
+  "lodes_release_audit": {
+    "crosswalk_official_checksum_verified": true,
+    "crosswalk_official_uncompressed_sha256": "2887134bbd056de8f8eb2d2dd4a099710e79ab7a50cd0b83600887fcd8c1b946",
+    "crosswalk_uncompressed_sha256": "2887134bbd056de8f8eb2d2dd4a099710e79ab7a50cd0b83600887fcd8c1b946",
+    "od_createdate": "20230321",
+    "od_endpoint_last_modified": "Mon, 03 Apr 2023 16:27:48 GMT",
+    "od_endpoint_metadata_retrieved": "2026-07-14",
+    "od_official_checksum_verified": true,
+    "od_official_uncompressed_sha256": "507c8291ea2c6e51710f5f3ba9976cea8a0bad720ae118374278d22256c332bd",
+    "od_original_release_vintage": null,
+    "od_original_release_vintage_status": "not_recovered; do not infer it from the current verification context",
+    "od_uncompressed_sha256": "507c8291ea2c6e51710f5f3ba9976cea8a0bad720ae118374278d22256c332bd",
+    "verification_context_data_vintage": "20251202_1657",
+    "verification_context_release_format_version": "8.4",
+    "verification_context_scope": "Current version/checksum context validates the frozen crosswalk and the unchanged decompressed 2019 OD content; it does not identify the OD file's original release vintage or format version."
+  },
+  "schema_version": "2",
+  "sources": [
+    {
+      "archive_member": "ccd_sch_029_1920_w_1a_082120.csv",
+      "name": "NCES CCD 2019-20 public-school directory",
+      "sha256": "6c6db0d6b97e5bc44dd834a98150f52cd395904090ff3b6887143dd717d5c241",
+      "size_bytes": 12360341,
+      "url": "https://nces.ed.gov/ccd/Data/zip/ccd_sch_029_1920_w_1a_082120.zip"
+    },
+    {
+      "archive_member": "EDGE_GEOCODE_PUBLICSCH_1920/EDGE_GEOCODE_PUBLICSCH_1920.TXT",
+      "name": "NCES EDGE 2019-20 public-school geocodes",
+      "sha256": "7f762acde016072bf9dbd16172e0e860c00945203d489343d0c7080e52774052",
+      "size_bytes": 28686687,
+      "url": "https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICSCH_1920.zip"
+    },
+    {
+      "archive_member": "ccd_SCH_052_1920_l_1a_082120.csv",
+      "name": "NCES CCD 2019-20 long-format membership",
+      "sha256": "a786b0dcebc675247810050c4e66386372d4af17d87221c9587f97df92f216fe",
+      "size_bytes": 175008563,
+      "url": "https://nces.ed.gov/ccd/Data/zip/ccd_SCH_052_1920_l_1a_082120.zip"
+    },
+    {
+      "name": "Census LODES8 NC 2019 main OD JT00 all-job linkages",
+      "sha256": "53654cbc08739865e6034e1196e48442a358ba647d38ef5053502419be51ca05",
+      "size_bytes": 22980877,
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nc/od/nc_od_main_JT00_2019.csv.gz"
+    },
+    {
+      "name": "Census LODES8 NC block crosswalk, 2025 verification context",
+      "sha256": "7576e2072bb9e4df02d4fcc4c83e9727077c5f5066fe69625c6fdb1c6135280e",
+      "size_bytes": 4268708,
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nc/nc_xwalk.csv.gz"
+    },
+    {
+      "name": "Census LODES8 NC version.txt, 2025 verification context",
+      "sha256": "8adb60f44c922c12fa95b83a41c019bc57fe3eb455fcf8df9b7029d78ba6d9d5",
+      "size_bytes": 129,
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nc/version.txt"
+    },
+    {
+      "name": "Census LODES8 NC SHA256SUM catalog, 2025 verification context",
+      "sha256": "adada90853175780f218b61851606c86c4be695e3f3b8b6741fa80b5f2dbff2a",
+      "size_bytes": 231387,
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nc/lodes_nc.sha256sum"
+    }
+  ],
+  "transformations": [
+    "Filter the CCD directory to ST/FIPST = NC/37 and retain unique NCESSCH IDs.",
+    "Read the documented headerless, pipe-delimited 2019-20 EDGE text member and join NCESSCH to five-digit CNTY; do not infer county from address or ZIP code.",
+    "Filter CCD membership to ST/FIPST = NC/37 and TOTAL_INDICATOR = 'Education Unit Total'; ignore all other detailed race, sex, and grade rows.",
+    "Handle a blank education-unit total by strict failure unless the caller explicitly enables exclusion and DMS_FLAG is 'Not reported'; record excluded NCESSCH IDs and do not impute enrollment.",
+    "Sum public-school membership by selected EDGE county FIPS after complete directory and geocode joins.",
+    "Verify the decompressed 2019 OD and 2025-context crosswalk bytes against their entries in the frozen official Census SHA256SUM catalog; record the OD createdate separately and do not infer its original release vintage from the current version.txt.",
+    "Map every 15-digit LODES home/work block through the frozen official tabblk2020-to-cty crosswalk; audit all prefix differences and aggregate JT00 S000 all-job residence-to-workplace linkage counts to selected county pairs, with the diagonal set to zero.",
+    "Normalize each off-diagonal all-job linkage-count row to one as structural influence; retain an all-zero row when its off-diagonal count is zero."
+  ]
+}

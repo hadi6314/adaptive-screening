@@ -1,0 +1,34 @@
+\begin{table}[tbp]
+\centering
+\caption{Learned policies for allocation across ten counties: the pre-registered comparisons}
+\label{tab:learned-alloc}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{2.05cm} L{0.85cm} R{0.8cm} *{6}{Y}}
+\toprule
+Setting & Spend & Tests & Ceiling & Learned policy's gain & Share of the ceiling & Tuned rule's gain & Learned minus rule & Learned minus day-14 \\
+\midrule
+Independent, half budget & 50\% & 0.50 & 34.5 & 11.8 & 34\% & 0.6 & 11.2 & $-$21.4 \\
+ &  &  & \ivl{[31.9, 36.9]} & \ivl{[10.5, 13.0]} & \ivl{[31, 37]} & \ivl{[$-$1.4, 2.5]} & \ivl{[9.6, 12.8]} & \ivl{[$-$23.4, $-$19.2]} \\[2pt]
+ & Full & 0.99 & 49.5 & 18.9 & 38\% & 3.6 & 15.4 & $-$26.4 \\
+ &  &  & \ivl{[46.0, 53.2]} & \ivl{[16.2, 22.0]} & \ivl{[34, 43]} & \ivl{[0.3, 6.8]} & \ivl{[13.3, 17.6]} & \ivl{[$-$28.9, $-$24.0]} \\[2pt]
+Sparse links, half budget & 50\% & 0.50 & 75.0 & 5.1 & 7\% & $-$19.8 & 24.9 & $-$63.9 \\
+ &  &  & \ivl{[67.7, 82.9]} & \ivl{[2.6, 7.9]} & \ivl{[4, 10]} & \ivl{[$-$23.2, $-$16.2]} & \ivl{[21.8, 27.9]} & \ivl{[$-$70.1, $-$57.7]} \\[2pt]
+ & Full & 0.99 & 70.0 & 13.2 & 19\% & 2.3 & 10.9 & $-$48.1 \\
+ &  &  & \ivl{[63.3, 77.1]} & \ivl{[9.8, 16.8]} & \ivl{[15, 23]} & \ivl{[$-$1.5, 6.2]} & \ivl{[7.6, 14.1]} & \ivl{[$-$52.9, $-$43.7]} \\[2pt]
+Travelling wave & 50\% & 0.99 & 49.0 & 23.9 & 49\% & $-$58.9 & 82.8 & $-$20.7 \\
+ &  &  & \ivl{[42.9, 54.8]} & \ivl{[19.6, 27.8]} & \ivl{[43, 55]} & \ivl{[$-$70.7, $-$47.7]} & \ivl{[72.6, 93.3]} & \ivl{[$-$25.1, $-$16.3]} \\[2pt]
+ & Full & 1.98 & 18.5 & 0.6 & 3\% & $-$44.5 & 45.0 & $-$17.1 \\
+ &  &  & \ivl{[13.5, 24.0]} & \ivl{[$-$0.3, 1.8]} & \ivl{[$-$2, 8]} & \ivl{[$-$53.3, $-$36.0]} & \ivl{[36.1, 54.6]} & \ivl{[$-$21.9, $-$12.5]} \\[2pt]
+Synchronized & 50\% & 0.99 & 47.9 & 19.7 & 41\% & $-$21.6 & 41.3 & $-$22.1 \\
+ &  &  & \ivl{[42.6, 50.6]} & \ivl{[14.6, 24.6]} & \ivl{[31, 55]} & \ivl{[$-$27.2, $-$16.6]} & \ivl{[35.5, 47.7]} & \ivl{[$-$26.6, $-$16.9]} \\[2pt]
+ & Full & 1.78 & 12.2 & 4.3 & 35\% & $-$13.6 & 17.9 & $-$6.5 \\
+ &  &  & \ivl{[10.0, 14.4]} & \ivl{[1.7, 6.6]} & \ivl{[16, 48]} & \ivl{[$-$16.5, $-$10.6]} & \ivl{[16.3, 19.5]} & \ivl{[$-$8.0, $-$5.2]} \\[2pt]
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Tests: average tests per person per season. Infections averted per 1,000 people compared with the best fixed weekly county schedule at the same average spend (gains), and differences between classes at that spend; second line: 95\% intervals from 2,000 paired resamples of the 100 test scenarios, with every frontier recomputed in each resample. Ceiling: the gain of schedules chosen with the scenario known. Learned: the validation-selected seed at each price. Spend: share of the season's capacity, or the full budget (the largest spend every class reaches; in synchronized seasons 1.78 tests per person, the most the learned class spends). Rule: the tuned hotspot rule with a positivity-switched spend. Day-14: schedules chosen once the scenario is revealed on day 14. Population 361,144 in ten counties.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

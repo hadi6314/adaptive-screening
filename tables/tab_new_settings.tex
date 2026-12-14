@@ -1,0 +1,32 @@
+\begin{table}[tbp]
+\centering
+\caption{The stylized model and the second-order estimate on 32 new settings, beside the regime map}
+\label{tab:new-settings}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{1.6cm} L{0.6cm} R{1.2cm} *{6}{Y}}
+\toprule
+Points & Set & In the domain & Median ceiling outside it & Rank correlation & Median ratio [IQR] & Median absolute error & 90th percentile & Largest \\
+\midrule
+\multicolumn{9}{l}{\textit{Stylized ceiling}} \\
+All points & Map & 412 of 576 & 75.1 & 0.97 & 0.69 [0.55, 0.82] & 0.54 & 3.6 & 21.8 \\
+ & New & 122 of 288 & 109.7 & 0.95 & 0.73 [0.51, 0.90] & 2.00 & 7.9 & 32.2 \\
+With surges & Map & 91 of 117 & 62.0 & 0.95 & 0.43 [0.35, 0.61] & 2.41 & 7.9 & 21.8 \\
+ & New & 82 of 171 & 115.0 & 0.94 & 0.74 [0.48, 0.93] & 2.35 & 8.7 & 32.2 \\
+Without surges & Map & 321 of 459 & 88.9 & 0.99 & 0.73 [0.60, 0.83] & 0.39 & 1.6 & 9.8 \\
+ & New & 40 of 117 & 103.4 & 0.96 & 0.72 [0.59, 0.83] & 1.23 & 5.4 & 7.0 \\
+\multicolumn{9}{l}{\textit{Second order (full model)}} \\
+All points & Map & 546 of 576 & 212.5 & 0.96 & 0.96 [0.67, 1.25] & 1.23 & 29.1 & 134.5 \\
+ & New & 216 of 288 & 119.1 & 0.88 & 0.81 [0.42, 1.26] & 8.10 & 88.1 & 128.9 \\
+With surges & Map & 117 of 117 & -- & 0.95 & 0.64 [0.43, 0.85] & 2.88 & 18.5 & 53.8 \\
+ & New & 139 of 171 & 141.4 & 0.88 & 0.77 [0.40, 1.19] & 6.76 & 79.6 & 126.0 \\
+Without surges & Map & 429 of 459 & 212.5 & 0.97 & 1.06 [0.77, 1.32] & 0.74 & 33.4 & 134.5 \\
+ & New & 77 of 117 & 102.7 & 0.89 & 0.86 [0.49, 1.52] & 9.98 & 97.3 & 128.9 \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item Points: settings $\times$ the nine spends from 4 to 40 tests per person. Map: the regime map's 64 settings; New: 32 settings drawn by Latin hypercube within the map's lever ranges after the stylized model was calibrated, with the map's mean-field classes. Errors and ceilings in infections per 1,000 people, against the computed mean-field ceiling. Stylized ceiling: $\kappa$ frozen at the map's calibration, on its domain (no scenario's $R$ at or above 0.95 at the fixed intensity, both ceilings positive). Second order: the full model's estimate with half-window $0.25b$, on its domain (positive mean curvature and implied reallocation at most the spend; at six points of the new settings the mean curvature is zero to rounding, and they are outside it).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -1,0 +1,96 @@
+setting,stage1_id,spend_level,tests_per_person,quantity,estimate,lo95,hi95,wording
+base,p000,4.0,4,learned gain over fixed,57.2126,43.3153,71.7878,ahead
+base,p000,4.0,4,learned share of the ceiling,0.884911,0.842547,0.915859,
+base,p000,4.0,4,learned lead over calendar-only,56.9565,42.8022,71.8167,ahead
+base,p000,4.0,4,learned lead over volume-only,59.8455,47.3447,72.52,ahead
+base,p000,4.0,4,controls' reading,,,,"information, including the reports' contents"
+base,p000,6.0,6,learned gain over fixed,22.273,16.2198,28.9854,ahead
+base,p000,6.0,6,learned share of the ceiling,0.899623,0.848905,0.935639,
+base,p000,6.0,6,learned lead over calendar-only,22.8654,16.7866,29.6484,ahead
+base,p000,6.0,6,learned lead over volume-only,21.955,16.4127,27.9836,ahead
+base,p000,6.0,6,controls' reading,,,,"information, including the reports' contents"
+base,p000,8.0,8,learned gain over fixed,10.81,7.83906,14.091,ahead
+base,p000,8.0,8,learned share of the ceiling,0.846421,0.787831,0.893178,
+base,p000,8.0,8,learned lead over calendar-only,10.9764,7.77899,14.4195,ahead
+base,p000,8.0,8,learned lead over volume-only,8.55759,6.04517,11.2855,ahead
+base,p000,8.0,8,controls' reading,,,,"information, including the reports' contents"
+turnaround4,p028,8.0,8,learned gain over fixed,116.991,105.099,128.858,ahead
+turnaround4,p028,8.0,8,learned share of the ceiling,0.884252,0.867408,0.902277,
+turnaround4,p028,8.0,8,learned lead over calendar-only,106.373,86.127,127.18,ahead
+turnaround4,p028,8.0,8,learned lead over volume-only,40.2921,30.6391,50.2981,ahead
+turnaround4,p028,8.0,8,controls' reading,,,,"information, including the reports' contents"
+turnaround4,p028,12.0,12,learned gain over fixed,67.1597,50.7909,84.3629,ahead
+turnaround4,p028,12.0,12,learned share of the ceiling,0.895621,0.869732,0.913846,
+turnaround4,p028,12.0,12,learned lead over calendar-only,85.8113,66.3561,106.085,ahead
+turnaround4,p028,12.0,12,learned lead over volume-only,25.9725,15.5535,36.9854,ahead
+turnaround4,p028,12.0,12,controls' reading,,,,"information, including the reports' contents"
+turnaround4,p028,16.0,16,learned gain over fixed,34.9639,25.2149,45.2778,ahead
+turnaround4,p028,16.0,16,learned share of the ceiling,0.861255,0.81599,0.893508,
+turnaround4,p028,16.0,16,learned lead over calendar-only,39.0903,28.0084,51.0505,ahead
+turnaround4,p028,16.0,16,learned lead over volume-only,19.942,13.9668,26.4247,ahead
+turnaround4,p028,16.0,16,controls' reading,,,,"information, including the reports' contents"
+sensitivity05,p029,4.0,4,learned gain over fixed,83.5499,68.1644,98.9749,ahead
+sensitivity05,p029,4.0,4,learned share of the ceiling,0.762133,0.708483,0.81126,
+sensitivity05,p029,4.0,4,learned lead over calendar-only,84.1522,70.0766,98.1308,ahead
+sensitivity05,p029,4.0,4,learned lead over volume-only,73.9917,60.7885,87.4925,ahead
+sensitivity05,p029,4.0,4,controls' reading,,,,"information, including the reports' contents"
+sensitivity05,p029,6.0,6,learned gain over fixed,84.6629,67.3003,102.591,ahead
+sensitivity05,p029,6.0,6,learned share of the ceiling,0.879386,0.846089,0.90488,
+sensitivity05,p029,6.0,6,learned lead over calendar-only,102.102,83.9099,120.569,ahead
+sensitivity05,p029,6.0,6,learned lead over volume-only,81.4094,66.381,96.8942,ahead
+sensitivity05,p029,6.0,6,controls' reading,,,,"information, including the reports' contents"
+sensitivity05,p029,8.0,8,learned gain over fixed,59.12,45.8731,73.0421,ahead
+sensitivity05,p029,8.0,8,learned share of the ceiling,0.898782,0.857023,0.930371,
+sensitivity05,p029,8.0,8,learned lead over calendar-only,67.8609,53.0475,82.867,ahead
+sensitivity05,p029,8.0,8,learned lead over volume-only,46.0161,34.2956,58.0742,ahead
+sensitivity05,p029,8.0,8,controls' reading,,,,"information, including the reports' contents"
+spread09,p011,6.0,6,learned gain over fixed,195.551,174.013,217.363,ahead
+spread09,p011,6.0,6,learned share of the ceiling,0.907733,0.884598,0.935568,
+spread09,p011,6.0,6,learned lead over calendar-only,,,,not made
+spread09,p011,6.0,6,learned lead over volume-only,54.2099,41.6278,67.2885,ahead
+spread09,p011,6.0,6,controls' reading,,,,not read (a comparison is not made or has no interval)
+spread09,p011,8.0,8,learned gain over fixed,130.008,111.492,149.514,ahead
+spread09,p011,8.0,8,learned share of the ceiling,0.93144,0.912974,0.954585,
+spread09,p011,8.0,8,learned lead over calendar-only,,,,not made
+spread09,p011,8.0,8,learned lead over volume-only,35.7318,25.7828,46.0257,ahead
+spread09,p011,8.0,8,controls' reading,,,,not read (a comparison is not made or has no interval)
+independent_half,a00,50% of capacity,0.495383,learned gain over fixed,12.0251,10.7395,13.3938,ahead
+independent_half,a00,50% of capacity,0.495383,learned share of the ceiling,0.335908,0.304396,0.368317,
+independent_half,a00,50% of capacity,0.495383,learned lead over calendar-only,11.5127,9.95164,13.1235,ahead
+independent_half,a00,50% of capacity,0.495383,learned lead over volume-only,12.2075,10.9055,13.5707,ahead
+independent_half,a00,50% of capacity,0.495383,controls' reading,,,,"information, including the reports' contents"
+independent_half,a00,full budget,0.988967,learned gain over fixed,22.0616,18.9434,25.4613,ahead
+independent_half,a00,full budget,0.988967,learned share of the ceiling,0.433178,0.392404,0.47115,
+independent_half,a00,full budget,0.988967,learned lead over calendar-only,23.908,21.6677,26.2715,ahead
+independent_half,a00,full budget,0.988967,learned lead over volume-only,22.3755,19.2941,25.6508,ahead
+independent_half,a00,full budget,0.988967,controls' reading,,,,"information, including the reports' contents"
+sparse_half,a03,50% of capacity,0.495512,learned gain over fixed,5.67397,3.03495,8.53761,ahead
+sparse_half,a03,50% of capacity,0.495512,learned share of the ceiling,0.0805489,0.044216,0.115691,
+sparse_half,a03,50% of capacity,0.495512,learned lead over calendar-only,7.42449,4.68067,10.3874,ahead
+sparse_half,a03,50% of capacity,0.495512,learned lead over volume-only,9.48212,6.70878,12.3362,ahead
+sparse_half,a03,50% of capacity,0.495512,controls' reading,,,,"information, including the reports' contents"
+sparse_half,a03,full budget,0.990712,learned gain over fixed,13.7298,10.267,17.5159,ahead
+sparse_half,a03,full budget,0.990712,learned share of the ceiling,0.192339,0.150492,0.236649,
+sparse_half,a03,full budget,0.990712,learned lead over calendar-only,,,,not made
+sparse_half,a03,full budget,0.990712,learned lead over volume-only,,,,not made
+sparse_half,a03,full budget,0.990712,controls' reading,,,,not read (a comparison is not made or has no interval)
+wave,a10,50% of capacity,0.989575,learned gain over fixed,23.869,19.448,28.2615,ahead
+wave,a10,50% of capacity,0.989575,learned share of the ceiling,0.496797,0.429389,0.555825,
+wave,a10,50% of capacity,0.989575,learned lead over calendar-only,24.6747,20.2931,29.1108,ahead
+wave,a10,50% of capacity,0.989575,learned lead over volume-only,24.6756,20.294,29.1115,ahead
+wave,a10,50% of capacity,0.989575,controls' reading,,,,"information, including the reports' contents"
+wave,a10,full budget,1.97907,learned gain over fixed,-0.159836,-0.880485,0.611204,no clear difference
+wave,a10,full budget,1.97907,learned share of the ceiling,-0.0131539,-0.0870268,0.0451953,
+wave,a10,full budget,1.97907,learned lead over calendar-only,,,,not made
+wave,a10,full budget,1.97907,learned lead over volume-only,,,,not made
+wave,a10,full budget,1.97907,controls' reading,,,,not read (a comparison is not made or has no interval)
+sync,a13,50% of capacity,0.987847,learned gain over fixed,14.7366,10.4413,19.6894,ahead
+sync,a13,50% of capacity,0.987847,learned share of the ceiling,0.33891,0.244244,0.447316,
+sync,a13,50% of capacity,0.987847,learned lead over calendar-only,15.2608,10.7864,20.2744,ahead
+sync,a13,50% of capacity,0.987847,learned lead over volume-only,15.5104,10.9767,20.6219,ahead
+sync,a13,50% of capacity,0.987847,controls' reading,,,,"information, including the reports' contents"
+sync,a13,full budget,1.78222,learned gain over fixed,5.05086,3.97734,6.13271,ahead
+sync,a13,full budget,1.78222,learned share of the ceiling,0.389205,0.330464,0.445227,
+sync,a13,full budget,1.78222,learned lead over calendar-only,4.75012,3.67172,5.88072,ahead
+sync,a13,full budget,1.78222,learned lead over volume-only,4.76797,3.6848,5.91566,ahead
+sync,a13,full budget,1.78222,controls' reading,,,,"information, including the reports' contents"

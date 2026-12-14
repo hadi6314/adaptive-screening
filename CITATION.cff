@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Adaptive epidemic screening: code and data for 'When does adaptive epidemic screening pay? Ceilings, simple rules and learned policies at equal testing'"
+type: software
+authors:
+  - family-names: "Moheb-Alizadeh"
+    given-names: "Hadi"
+    affiliation: "Graduate Program in Operations Research, North Carolina State University"
+repository-code: "https://github.com/hadi6314/adaptive-screening"
+license: MIT
+date-released: "2026-12-14"
+keywords:
+  - epidemic screening
+  - value of information
+  - information relaxation
+  - reinforcement learning
+  - operations research

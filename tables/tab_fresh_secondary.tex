@@ -1,0 +1,37 @@
+\begin{table}[tbp]
+\centering
+\caption{Part~3 on fresh scenarios: the secondary comparisons}
+\label{tab:fresh-secondary}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{1.9cm} L{0.8cm} R{0.7cm} *{6}{Y}}
+\toprule
+Setting & Spend & Tests & Learned minus rule & Learned minus day-14 & Calendar-only's gain & Learned's gain by seed (seeds read) & Refined ceiling & Learned's gain over the refined fixed class \\
+\midrule
+Base setting &  & 4 & 159.4 [130.6, 189.0] & $-$6.4 [$-$7.9, $-$5.2] & 0.3 [$-$0.5, 1.0] & 55.9 to 57.2 (3) & 66.9 & 55.7 [42.2, 69.9] \\
+ &  & 6 & 84.9 [63.3, 108.7] & $-$1.7 [$-$2.5, $-$1.1] & $-$0.6 [$-$1.0, $-$0.2] & 18.3 to 22.9 (3) & 24.6 & 22.3 [16.2, 29.0] \\
+ &  & 8 & 16.3 [11.5, 21.1] & $-$1.5 [$-$2.0, $-$1.1] & $-$0.2 [$-$0.5, 0.1] & 10.7 to 11.2 (3) & 11.0 & 9.1 [6.3, 12.2] \\
+Results after 4 days &  & 8 & 116.6 [97.7, 136.5] & $-$9.6 [$-$11.8, $-$7.4] & 10.6 [1.4, 19.5] & 110.7 to 116.3 (3) & 118.4 & 104.8 [82.8, 127.5] \\
+ &  & 12 & 81.6 [62.7, 101.0] & $-$5.9 [$-$6.8, $-$5.0] & $-$18.7 [$-$22.2, $-$15.2] & 63.6 to 67.3 (3) & 70.5 & 62.1 [46.3, 78.7] \\
+ &  & 16 & 48.2 [36.2, 60.9] & $-$4.4 [$-$5.1, $-$3.8] & $-$4.1 [$-$5.9, $-$2.4] & 34.7 to 36.3 (3) & 38.4 & 32.1 [22.9, 42.0] \\
+Test sensitivity 0.5 &  & 4 & 131.6 [123.0, 139.7] & $-$26.5 [$-$31.1, $-$21.6] & $-$0.6 [$-$7.8, 6.2] & 74.3 to 84.8 (3) & 120.1 & 83.5 [68.2, 99.0] \\
+ &  & 6 & 134.2 [119.1, 149.7] & $-$10.5 [$-$12.3, $-$8.9] & $-$17.4 [$-$20.7, $-$14.4] & 82.0 to 84.9 (3) & 98.8 & 82.7 [65.4, 100.5] \\
+ &  & 8 & 81.3 [67.0, 95.9] & $-$5.9 [$-$7.0, $-$4.9] & $-$8.7 [$-$10.7, $-$6.7] & 57.3 to 59.6 (3) & 65.7 & 56.0 [42.9, 69.8] \\
+Transmission $\pm$90\% &  & 6 & 92.3 [60.5, 123.8] & $-$8.1 [$-$11.2, $-$5.3] & -- & 192.1 to 196.4 (3) & 206.3 & 187.6 [164.5, 210.9] \\
+ &  & 8 & 46.7 [23.0, 70.9] & $-$7.8 [$-$12.6, $-$3.1] & -- & 130.3 to 134.2 (3) & 128.6 & 119.4 [95.3, 144.9] \\
+Independent, half budget & 50\% & 0.50 & 10.9 [9.1, 12.6] & $-$22.3 [$-$24.4, $-$20.3] & 0.5 [$-$0.4, 1.4] & 11.4 to 12.0 (3) & 38.1 & 12.0 [10.7, 13.4] \\
+ & Full & 0.99 & 15.3 [12.9, 17.5] & $-$23.5 [$-$25.4, $-$21.8] & $-$1.8 [$-$4.6, 1.1] & $-$6.3 to 22.1 (3) & 50.8 & 22.0 [18.9, 25.4] \\
+Sparse links, half budget & 50\% & 0.50 & 22.8 [20.1, 25.5] & $-$59.5 [$-$66.0, $-$53.5] & $-$1.8 [$-$2.7, $-$0.9] & 6.3 to 8.7 (3) & 72.1 & 0.0 [$-$3.1, 3.1] \\
+ & Full & 0.99 & 9.2 [5.5, 12.8] & $-$48.5 [$-$53.5, $-$43.7] & -- & 13.7 (1) & 71.5 & 13.7 [10.3, 17.5] \\
+Travelling wave & 50\% & 0.99 & 69.2 [59.7, 78.6] & $-$18.3 [$-$21.3, $-$15.2] & $-$0.8 [$-$1.3, $-$0.3] & 23.8 to 26.5 (3) & 52.2 & 21.7 [17.2, 26.2] \\
+ & Full & 1.98 & 32.1 [25.3, 39.1] & $-$11.3 [$-$14.9, $-$8.0] & -- & $-$0.2 to 1.5 (2) & 12.2 & $-$0.2 [$-$0.9, 0.6] \\
+Synchronized & 50\% & 0.99 & 40.3 [33.1, 47.3] & $-$22.4 [$-$26.9, $-$17.8] & $-$0.5 [$-$1.0, $-$0.1] & 13.1 to 15.8 (3) & 36.9 & 5.4 [0.7, 10.4] \\
+ & Full & 1.78 & 21.8 [18.4, 24.9] & $-$6.6 [$-$8.0, $-$5.2] & 0.3 [$-$0.2, 0.8] & 3.7 to 5.1 (2) & 11.9 & 3.9 [3.0, 4.9] \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item Infections per 1,000 people on the fresh scenarios, read as in Table~\ref{tab:fresh} (mixtures fixed on Stage~1's test bank), with 95\% intervals. Rule: the re-tuned threshold rule at one site, the tuned switching hotspot rule across counties. Day-14: one calendar or schedule for the first two weeks, fitted on Stage~1's training scenarios, then one per fresh scenario. Calendar-only's gain: over the fixed class. By seed: each training seed's own policies, mixtures from that seed's frontier on Stage~1's test bank (a seed is not read where its frontier does not reach the spend). Refined: Stage~1's fixed and scenario-known classes over the maps' 27 and 21 prices (the registered comparison uses the 14 and 11 doubling prices).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

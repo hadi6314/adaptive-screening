@@ -1,0 +1,5 @@
+setting,tests_per_person,frontier_reading,calendar_least_spend_stage1,registered_lead_over_calendar_per_1000,lead_over_calendar_with_no_screen_per_1000,lead_lo95,lead_hi95,reading,no_screen_weight,mix_calendar_plus,learned_gain_over_fixed_per_1000,calendar_plus_scored_tests_per_person
+spread09,6,registered,9.808145,,197.7682,175.1561,220.2493,ahead,0.3882635,"7,6,0.611736,-0.0451873",195.5511,5.983036
+spread09,8,registered,9.808145,,132.964,112.8807,153.6017,ahead,0.1843514,"7,6,0.815649,-0.0451873",130.0078,7.977381
+spread09,6,budget,9.808145,,197.7682,175.1561,220.2493,ahead,0.3882635,"7,6,0.611736,-0.0451873",195.5511,5.983036
+spread09,8,budget,9.808145,,132.964,112.8807,153.6017,ahead,0.1843514,"7,6,0.815649,-0.0451873",130.0078,7.977381

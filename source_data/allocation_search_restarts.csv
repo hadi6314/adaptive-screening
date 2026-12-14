@@ -1,0 +1,6 @@
+setting,regime,price,scenarios,fixed_found_train_loss_per_1000,fixed_best_random_start_train_loss_per_1000,fixed_improvement_per_1000,fixed_improvement_share_of_ceiling,known_share_improved,known_mean_improvement_per_1000,known_max_improvement_per_1000,known_mean_improvement_share_of_ceiling,ceiling_on_these_scenarios_per_1000,known_start_won_fixed,known_start_won_burden,known_start_won_random0,known_start_won_random1,compute_seconds
+a01,independent,0.01,20,456.81275,457.37164,0.0,0.0,0.55,0.56513,3.67736,0.009,62.80387,8,1,5,6,373.42149
+a04,sparse,0.01,20,350.39837,349.19799,1.20038,0.01587,0.15,0.01804,0.23317,0.00024,75.63691,5,7,2,6,564.17274
+a07,heterogeneous,0.01,20,446.09681,445.87399,0.22282,0.00773,0.3,0.19291,1.47733,0.00669,28.83162,3,12,4,1,503.7583
+a10,traveling_wave,0.01,20,312.04992,311.79155,0.25836,0.01235,0.25,0.19133,2.03898,0.00915,20.91954,11,4,3,2,475.97232
+a13,synchronized,0.01,20,435.11701,435.28353,0.0,0.0,0.2,0.03927,0.36057,0.0048,8.18719,6,8,0,6,589.61075

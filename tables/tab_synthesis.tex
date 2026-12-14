@@ -1,0 +1,31 @@
+\begin{table}[tbp]
+\centering
+\caption{When adapting pays: a summary of the evidence}
+\label{tab:synthesis}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{3.1cm} R{0.95cm} *{6}{Y}}
+\toprule
+Condition & Tests per person & Ceiling per 1,000, pooled budget (\% of fixed policy's infections) & Kept with a scenario-wise mean budget & Kept with the scenario revealed on day 14 & Tuned rule's gain per 1,000 & Learned policy's gain as a share of the ceiling & Learned policy's gain per 1,000, budget held in every season \\
+\midrule
+\multicolumn{8}{l}{\textit{One site}} \\
+Steady seasons (base) & 16 & 1.7 (7\%) & 26\% & 88\% & $-$0.3, no clear difference & 37\%, ahead & not run \\
+Steady seasons, low spend (base) & 4 & 55.7 (38\%) & 23\% & 97\% & $-$86.3, behind & 87\%, ahead & $-$0.7, no clear difference \\
+Results after 4 days & 16 & 33.1 (32\%) & 25\% & 97\% & $-$8.2, behind & 82\%, ahead & $-$2.3, behind \\
+Test sensitivity 0.5 & 6 & 85.6 (40\%) & 28\% & 98\% & $-$47.0, behind & 88\%, ahead & 0.1, no clear difference \\
+Transmission level uncertain to $\pm$90\% & 6 & 201.8 (80\%) & 46\% & 96\% & 110.1, ahead & 93\%, ahead & 0.5, no clear difference \\
+10-fold importation surge in every season & 16 & 9.5 (16\%) & 82\% & 97\% & 4.4, ahead & not trained & not run \\
+\multicolumn{8}{l}{\textit{Ten counties}} \\
+Independent epidemics, half budget & 0.99 & 49.5 (10\%) & 101\% & 92\% & 3.6, ahead & 38\%, ahead & 9.9, ahead \\
+Sparsely linked epidemics, half budget & 0.99 & 70.0 (16\%) & 100\% & 88\% & 2.3, no clear difference & 19\%, ahead & 10.0, ahead \\
+Heterogeneous epidemics & 1.97 & 31.8 (8\%) & 103\% & 92\% & 8.4, ahead & not trained & not run \\
+Travelling wave & 1.98 & 18.5 (6\%) & 106\% & 96\% & $-$44.5, behind & 3\%, no clear difference & 2.2, ahead \\
+Synchronized epidemics & 1.78 & 12.2 (3\%) & 122\% & 88\% & $-$13.6, behind & 35\%, ahead & 0.1, no clear difference \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Gains are compared with the best fixed calendar or weekly county schedule at the same average spend; ahead, behind: the 95\% interval over the test scenarios lies above or below zero. Rows with a learned policy are read in the stochastic simulator at a spend of the learned-policy comparison (Tables~\ref{tab:learned-single} and~\ref{tab:learned-alloc}; the base at 16 tests is a secondary spend), from the maps' first runs at doubling prices, as registered; the two rows without one come from the refined maps (ceiling and day-14 share in mean field, the rule in the simulator). Ten counties: read at the full budget; in synchronized seasons at 1.78 tests per person. Kept with a scenario-wise mean budget: the ceiling when no season's spend given the scenario, counting a mixture at its average, may exceed the target, over the pooled ceiling, from the refined maps in mean field (Table~\ref{tab:season-cap}), across counties at the refined map's full budget. Across counties the learned policies act on another menu than the schedules they are compared with, so their shares are ratios to the ceiling, not shares of a bound. Budget held in every season: Part~4's hard budget at the same tests per person, across counties at the region's kit stock (1 or 2 tests per person), on Part~4's fresh scenarios (Table~\ref{tab:hard-budget}); not run: Part~4 has no such budget. The ceiling and the rule are estimates from heuristic searches, the learned policies' gains are observed gains of fitted policies, and the bound of Theorem~\ref{thm:ceiling} concerns the exact classes.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -1,0 +1,5 @@
+schedule,tests_per_person_mf,tests_per_person_sim,infections_per_1000_mf,infections_per_1000_sim,rel_diff_total,median_abs_z,max_abs_z,rel_diff_smallest_two_counties,max_abs_rel_diff_any_county
+"population shares, full capacity",1.97874,1.97869,445.60411,444.93853,-0.00149,0.87619,3.30618,"-0.0056, -0.0028",0.00559
+"population shares, half capacity",0.99599,0.99596,525.39191,524.58538,-0.00154,0.68818,3.38235,"-0.0040, -0.0029",0.00408
+random weekly schedule,1.46279,1.46279,486.31926,485.28516,-0.00213,0.77354,4.31522,"-0.0044, -0.0061",0.00614
+never screen,0.0,0.0,608.02517,607.14726,-0.00144,0.85413,3.31514,"-0.0023, -0.0053",0.00527

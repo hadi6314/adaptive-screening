@@ -1,0 +1,59 @@
+{
+  "source": "Registered confirmatory study confirmatory_v3 (02_Research_Workspace/artifacts/confirmatory_v3/registry/confirmatory_study.json, scientific_inputs.scenario_design)",
+  "tasks": {
+    "cadence": {
+      "design_fingerprint": "cff7e8ab7262afb4",
+      "registered_bank_fingerprints_macos_arm64": {"training": "f8b1db6c570cc27b", "validation": "f4e83f6cb4973f1e", "test": "c10f40036ff6703b"},
+      "objective_normalizers_IN_UIPD_TC": [4682.0375, 10701.20625, 2911050.55],
+      "balanced_weights": [0.4, 0.3, 0.3],
+      "scenario_design": {
+        "beta_level_range": [0.16, 0.32],
+        "capacity_fraction_range": [1.0, 1.0],
+        "cases_per_regime": {"test": 100, "training": 20, "validation": 20},
+        "confirmation_delay_days": 1,
+        "coupling_range": [0.05, 0.35],
+        "episode_kit_budget": 14303440,
+        "external_hazard_range": [2e-05, 0.0002],
+        "horizon_days": 112,
+        "initial_exposed_fraction_range": [0.001, 0.005],
+        "initial_infectious_fraction_range": [0.0005, 0.003],
+        "initial_recovered_fraction": 0.0,
+        "master_seed": 2026071401,
+        "operating_weekdays": [0, 1, 2, 3, 4],
+        "populations": [178793],
+        "regimes": ["independent"],
+        "schema_version": "1",
+        "site_ids": ["37183"],
+        "sparse_in_degree": 1,
+        "temporal_amplitude": 0.3
+      }
+    },
+    "allocation": {
+      "design_fingerprint": "f2bf2da6e01e6550",
+      "registered_bank_fingerprints_macos_arm64": {"training": "c0a132d081efe93b", "validation": "f7c898ff32a813b0", "test": "4bcd4955833e5aad"},
+      "objective_normalizers_IN_UIPD_TC": [143830.94375, 661028.471875, 813516.175],
+      "balanced_weights": [0.4, 0.3, 0.3],
+      "scenario_design": {
+        "beta_level_range": [0.16, 0.32],
+        "capacity_fraction_range": [0.015, 0.035],
+        "cases_per_regime": {"test": 20, "training": 8, "validation": 4},
+        "confirmation_delay_days": 1,
+        "coupling_range": [0.05, 0.35],
+        "episode_kit_budget": 722288,
+        "external_hazard_range": [2e-05, 0.0002],
+        "horizon_days": 112,
+        "initial_exposed_fraction_range": [0.001, 0.005],
+        "initial_infectious_fraction_range": [0.0005, 0.003],
+        "initial_recovered_fraction": 0.0,
+        "master_seed": 2026071402,
+        "operating_weekdays": [0, 1, 2, 3, 4],
+        "populations": [178793, 45517, 20964, 38958, 20678, 10496, 8965, 8864, 14880, 13029],
+        "regimes": ["independent", "synchronized", "traveling_wave", "sparse", "heterogeneous"],
+        "schema_version": "1",
+        "site_ids": ["37183", "37063", "37135", "37101", "37085", "37037", "37077", "37069", "37127", "37195"],
+        "sparse_in_degree": 2,
+        "temporal_amplitude": 0.3
+      }
+    }
+  }
+}

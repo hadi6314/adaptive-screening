@@ -1,0 +1,36 @@
+\begin{table}[tbp]
+\centering
+\caption{How much of the ceiling is foresight}
+\label{tab:foresight}
+\footnotesize
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{7.4cm} *{3}{Y}}
+\toprule
+ & Median or value & Range or 95\% interval & \\
+\midrule
+\multicolumn{4}{l}{\textit{A. Scenario revealed on day 14: share of the ceiling kept}} \\
+When to screen, 64 settings, 16 tests per person & 92.2\% & 76.9\%--98.3\% & \\
+Where to screen, 25 settings, full budget & 91.5\% & 71.0\%--96.5\% & \\
+\addlinespace
+\multicolumn{4}{l}{\textit{B. Surge timing hidden (large population, 10-fold surge in every season; balanced loss, mean field)}} \\
+Best fixed weekly plan & 0.9064 & & \\
+Best fixed calendar & 0.9010 & & \\
+Calendar per scenario that never reacts to the surge & 0.8693 & & \\
+Contingency plan: one calendar until the surge shows in reports, then one per surge week & 0.7996 & & \\
+Calendar per scenario and surge week (timing known) & 0.7978 & & \\
+Foresight gap (contingency minus timing known), mean field & 0.0019 & [0.0018, 0.0020] & \\
+Foresight gap, stochastic simulator & 0.0017 & [0.0014, 0.0019] & \\
+\addlinespace
+\multicolumn{4}{l}{\textit{C. Learning delay: one calendar for the first 7, 14 or 28 days, then one per scenario (balanced loss, mean field)}} \\
+ & 7 days & 14 days & 28 days \\
+Base & 96\% & 93\% & 84\% \\
+Wide transmission range & 98\% & 94\% & 85\% \\
+Importation surges & 97\% & 96\% & 92\% \\
+Tight kit budget & 46\% & 38\% & 35\% \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Panel A: mean field, at equal average tests (Sections~\ref{sec:results-when} and \ref{sec:results-where}). Panels B and C: the study's earlier balanced loss (Section~\ref{sec:design-school}), 100 test scenarios in a population of 178,793; in B each scenario is re-run with its surge starting in each of the 11 possible weeks (1,100 variants), and the stochastic gap uses 16 replicates per variant; in C, the share of the ceiling (best fixed calendar minus scenario-known calendars) that the delayed class keeps.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

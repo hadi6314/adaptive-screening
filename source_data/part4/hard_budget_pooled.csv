@@ -1,0 +1,9 @@
+setting,stage1_id,budget_level,tests_per_person,pooled_ceiling_per_1000_mf,pooled_ceiling_per_1000_mf_lo95,pooled_ceiling_per_1000_mf_hi95
+independent_half,a00,50% of capacity,0.49538,38.13012,35.90337,40.27246
+independent_half,a00,full budget,1.00000,50.65726,47.11272,54.18007
+sparse_half,a03,50% of capacity,0.49551,75.77965,67.91919,82.80076
+sparse_half,a03,full budget,1.00000,70.26356,63.08595,77.27622
+wave,a10,50% of capacity,0.98957,57.03391,49.93488,62.88318
+wave,a10,full budget,2.00000,19.34975,14.26835,24.82751
+sync,a13,50% of capacity,0.98784,39.73570,34.64679,44.51773
+sync,a13,full budget,2.00000,7.16824,5.81648,8.80792

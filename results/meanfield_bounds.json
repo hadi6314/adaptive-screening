@@ -1,0 +1,637 @@
+{
+ "base": {
+  "regime": "base",
+  "population": 178793,
+  "zeta": [
+   5130.49625,
+   11419.660625,
+   2911306.668125
+  ],
+  "r_eval": 16,
+  "mf_check": {
+   "every5": {
+    "mf_mean": 0.9673512756902565,
+    "stochastic_mean": 0.9678090766605475,
+    "mean_abs_scenario_diff": 0.005191287337839052,
+    "mean_scenario_mc_se": 0.006141814099032773
+   },
+   "every3": {
+    "mf_mean": 0.8793589117249831,
+    "stochastic_mean": 0.8794517758260127,
+    "mean_abs_scenario_diff": 0.0018546189926711022,
+    "mean_scenario_mc_se": 0.002682851345189058
+   },
+   "daily": {
+    "mf_mean": 1.6982906426337092,
+    "stochastic_mean": 1.6983237030049287,
+    "mean_abs_scenario_diff": 0.0010122337235694934,
+    "mean_scenario_mc_se": 0.001008458191319444
+   }
+  },
+  "mf": {
+   "static_weekly": 0.8449102384424235,
+   "static_calendar": 0.8330130904733356,
+   "known_weekly": 0.818815711211994,
+   "known_calendar": 0.806954560837623,
+   "ceiling_weekly": 0.026094527230429487,
+   "ceiling_calendar": 0.026058529635712646,
+   "calendar_vs_weekly_static": 0.011897147969087918
+  },
+  "static_weekly_plan": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5,
+   3,
+   3,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "static_calendar_days": [
+   0,
+   1,
+   3,
+   7,
+   11,
+   16,
+   21,
+   25,
+   30,
+   35,
+   39,
+   44,
+   49,
+   53,
+   59,
+   65,
+   72,
+   79,
+   86,
+   92,
+   98,
+   105
+  ],
+  "known_weekly_distinct_plans": 40,
+  "known_calendar_screening_days": {
+   "mean": 20.8,
+   "min": 12,
+   "max": 30
+  },
+  "stochastic": {
+   "static_weekly": {
+    "mean": 0.8450608023059661,
+    "ci95": [
+     0.8070570103659934,
+     0.8830700798095829
+    ],
+    "infections": 3601.553125,
+    "uipd": 6430.62125,
+    "screens": 3710457.264375
+   },
+   "static_calendar": {
+    "mean": 0.8329390838614057,
+    "ci95": [
+     0.7958275497150762,
+     0.8697400128147956
+    ],
+    "infections": 3433.9075,
+    "uipd": 5739.699375,
+    "screens": 3890582.076875
+   },
+   "known_weekly": {
+    "mean": 0.8185039697277552,
+    "ci95": [
+     0.7801054209417885,
+     0.8582908854740645
+    ],
+    "infections": 3484.97375,
+    "uipd": 6119.8475,
+    "screens": 3623090.744375
+   },
+   "known_calendar": {
+    "mean": 0.8066210956351725,
+    "ci95": [
+     0.7691307811411308,
+     0.845455210726168
+    ],
+    "infections": 3391.48875,
+    "uipd": 5731.96125,
+    "screens": 3675877.28125
+   }
+  },
+  "contrasts_vs_static_weekly": {
+   "static_calendar": {
+    "diff": -0.012121718444560548,
+    "ci95": [
+     -0.014161297582458312,
+     -0.010121637181188798
+    ]
+   },
+   "known_weekly": {
+    "diff": -0.02655683257821122,
+    "ci95": [
+     -0.03188215788277186,
+     -0.021331895243021825
+    ]
+   },
+   "known_calendar": {
+    "diff": -0.03843970667079373,
+    "ci95": [
+     -0.044065634756383885,
+     -0.03309307990765574
+    ]
+   }
+  },
+  "search_check": {
+   "n_scenarios": 20,
+   "n_random_starts": 5,
+   "share_improved": 0.0,
+   "mean_improvement": 0.0,
+   "max_improvement": 0.0
+  },
+  "seconds": 167.42716145515442
+ },
+ "wide_transmission": {
+  "regime": "wide_transmission",
+  "population": 178793,
+  "zeta": [
+   28008.42,
+   56020.96125,
+   2828630.946875
+  ],
+  "r_eval": 16,
+  "mf_check": {
+   "every5": {
+    "mf_mean": 1.091807342499747,
+    "stochastic_mean": 1.092332790207686,
+    "mean_abs_scenario_diff": 0.009465124601322502,
+    "mean_scenario_mc_se": 0.010136248106430226
+   },
+   "every3": {
+    "mf_mean": 0.6386349072740439,
+    "stochastic_mean": 0.638724327486194,
+    "mean_abs_scenario_diff": 0.0010409286112277704,
+    "mean_scenario_mc_se": 0.0012229289282669946
+   },
+   "daily": {
+    "mf_mean": 1.5866793248050917,
+    "stochastic_mean": 1.5866893088101925,
+    "mean_abs_scenario_diff": 0.00014905905210672144,
+    "mean_scenario_mc_se": 0.0001969886328692989
+   }
+  },
+  "mf": {
+   "static_weekly": 0.5771339909430523,
+   "static_calendar": 0.5744010992182578,
+   "known_weekly": 0.5049100896222112,
+   "known_calendar": 0.49773773192223414,
+   "ceiling_weekly": 0.07222390132084111,
+   "ceiling_calendar": 0.07666336729602363,
+   "calendar_vs_weekly_static": 0.0027328917247945173
+  },
+  "static_weekly_plan": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   0
+  ],
+  "static_calendar_days": [
+   0,
+   3,
+   7,
+   11,
+   16,
+   21,
+   25,
+   29,
+   32,
+   37,
+   42,
+   46,
+   50,
+   56,
+   60,
+   66,
+   73,
+   80,
+   87,
+   94,
+   100
+  ],
+  "known_weekly_distinct_plans": 70,
+  "known_calendar_screening_days": {
+   "mean": 16.78,
+   "min": 4,
+   "max": 28
+  },
+  "stochastic": {
+   "static_weekly": {
+    "mean": 0.577120686270663,
+    "ci95": [
+     0.5546249916091767,
+     0.6014709812158862
+    ],
+    "infections": 7417.355625,
+    "uipd": 12275.090625,
+    "screens": 3688679.17875
+   },
+   "static_calendar": {
+    "mean": 0.5737252276008656,
+    "ci95": [
+     0.5515141331459089,
+     0.597881475400665
+    ],
+    "infections": 7309.440625,
+    "uipd": 11950.1225,
+    "screens": 3686544.294375
+   },
+   "known_weekly": {
+    "mean": 0.5048788012698491,
+    "ci95": [
+     0.47573914034093767,
+     0.5368081042644176
+    ],
+    "infections": 7334.411875,
+    "uipd": 14725.95625,
+    "screens": 2918543.78625
+   },
+   "known_calendar": {
+    "mean": 0.49760762260374136,
+    "ci95": [
+     0.4690361689435384,
+     0.5285362785620374
+    ],
+    "infections": 6944.250625,
+    "uipd": 13934.690625,
+    "screens": 2942978.4575
+   }
+  },
+  "contrasts_vs_static_weekly": {
+   "static_calendar": {
+    "diff": -0.003395458669797428,
+    "ci95": [
+     -0.004203879091881129,
+     -0.0025981896876771634
+    ]
+   },
+   "known_weekly": {
+    "diff": -0.07224188500081401,
+    "ci95": [
+     -0.08693157833363391,
+     -0.0581906168896715
+    ]
+   },
+   "known_calendar": {
+    "diff": -0.0795130636669217,
+    "ci95": [
+     -0.0939519077823503,
+     -0.06554136757865019
+    ]
+   }
+  },
+  "search_check": {
+   "n_scenarios": 20,
+   "n_random_starts": 5,
+   "share_improved": 0.15,
+   "mean_improvement": 4.674171414834616e-05,
+   "max_improvement": 0.0005011874352514045
+  },
+  "seconds": 214.62987732887268
+ },
+ "import_surge": {
+  "regime": "import_surge",
+  "population": 178793,
+  "zeta": [
+   11383.5225,
+   24053.78125,
+   2893020.754375
+  ],
+  "r_eval": 16,
+  "mf_check": {
+   "every5": {
+    "mf_mean": 0.9891690765972784,
+    "stochastic_mean": 0.988764568235816,
+    "mean_abs_scenario_diff": 0.003052690576743684,
+    "mean_scenario_mc_se": 0.003778352553496126
+   },
+   "every3": {
+    "mf_mean": 0.9239144247301535,
+    "stochastic_mean": 0.9239821324375613,
+    "mean_abs_scenario_diff": 0.0016094821866588082,
+    "mean_scenario_mc_se": 0.0018159408855526007
+   },
+   "daily": {
+    "mf_mean": 1.731683587113197,
+    "stochastic_mean": 1.731648652481134,
+    "mean_abs_scenario_diff": 0.0005537912728055528,
+    "mean_scenario_mc_se": 0.0007286331932994116
+   }
+  },
+  "mf": {
+   "static_weekly": 0.9063817110340995,
+   "static_calendar": 0.9004544604885756,
+   "known_weekly": 0.8217792405070143,
+   "known_calendar": 0.797628916292024,
+   "ceiling_weekly": 0.08460247052708514,
+   "ceiling_calendar": 0.10282554419655154,
+   "calendar_vs_weekly_static": 0.005927250545523899
+  },
+  "static_weekly_plan": [
+   3,
+   5,
+   5,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5,
+   3,
+   3,
+   5
+  ],
+  "static_calendar_days": [
+   0,
+   2,
+   7,
+   11,
+   18,
+   24,
+   28,
+   32,
+   37,
+   42,
+   45,
+   49,
+   53,
+   58,
+   63,
+   66,
+   70,
+   74,
+   80,
+   86,
+   91,
+   95,
+   99,
+   105
+  ],
+  "known_weekly_distinct_plans": 89,
+  "known_calendar_screening_days": {
+   "mean": 19.35,
+   "min": 9,
+   "max": 29
+  },
+  "stochastic": {
+   "static_weekly": {
+    "mean": 0.9065359044601322,
+    "ci95": [
+     0.8668164363303399,
+     0.947467832126685
+    ],
+    "infections": 8473.985625,
+    "uipd": 12646.21875,
+    "screens": 4190833.7725
+   },
+   "static_calendar": {
+    "mean": 0.9001824628726542,
+    "ci95": [
+     0.8603512663538391,
+     0.9400089647286882
+    ],
+    "infections": 8408.945,
+    "uipd": 12308.27125,
+    "screens": 4192385.721875
+   },
+   "known_weekly": {
+    "mean": 0.8221641739587171,
+    "ci95": [
+     0.7794439173790427,
+     0.863050153047847
+    ],
+    "infections": 8390.703125,
+    "uipd": 12839.955,
+    "screens": 3406622.97625
+   },
+   "known_calendar": {
+    "mean": 0.7978322525031533,
+    "ci95": [
+     0.7575580148128359,
+     0.8362987968860881
+    ],
+    "infections": 8170.88125,
+    "uipd": 11745.630625,
+    "screens": 3379049.86875
+   }
+  },
+  "contrasts_vs_static_weekly": {
+   "static_calendar": {
+    "diff": -0.006353441587477678,
+    "ci95": [
+     -0.00854750874330505,
+     -0.004258813219750882
+    ]
+   },
+   "known_weekly": {
+    "diff": -0.08437173050141508,
+    "ci95": [
+     -0.09168915385211343,
+     -0.07715220926688889
+    ]
+   },
+   "known_calendar": {
+    "diff": -0.10870365195697886,
+    "ci95": [
+     -0.11546191485106427,
+     -0.10226940421160599
+    ]
+   }
+  },
+  "search_check": {
+   "n_scenarios": 20,
+   "n_random_starts": 5,
+   "share_improved": 0.05,
+   "mean_improvement": 1.734723627766499e-06,
+   "max_improvement": 3.469447255532998e-05
+  },
+  "seconds": 202.72731113433838
+ },
+ "tight_budget": {
+  "regime": "tight_budget",
+  "population": 178793,
+  "zeta": [
+   6431.905,
+   17278.74875,
+   2225170.475
+  ],
+  "r_eval": 16,
+  "mf_check": {
+   "every5": {
+    "mf_mean": 0.9432329197009964,
+    "stochastic_mean": 0.9434787213490649,
+    "mean_abs_scenario_diff": 0.004935675310175669,
+    "mean_scenario_mc_se": 0.005989460663172133
+   },
+   "every3": {
+    "mf_mean": 1.4025048330158267,
+    "stochastic_mean": 1.4035110645641362,
+    "mean_abs_scenario_diff": 0.009875298531481828,
+    "mean_scenario_mc_se": 0.015979173077599444
+   },
+   "daily": {
+    "mf_mean": 5.429243537016074,
+    "stochastic_mean": 5.4216180802564296,
+    "mean_abs_scenario_diff": 0.04829513380509864,
+    "mean_scenario_mc_se": 0.07528904777547588
+   }
+  },
+  "mf": {
+   "static_weekly": 0.9036902250049049,
+   "static_calendar": 0.890298976171798,
+   "known_weekly": 0.8792917200868253,
+   "known_calendar": 0.8683706902761419,
+   "ceiling_weekly": 0.0243985049180796,
+   "ceiling_calendar": 0.021928285895656097,
+   "calendar_vs_weekly_static": 0.013391248833106939
+  },
+  "static_weekly_plan": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   3,
+   0,
+   5,
+   3,
+   0,
+   5,
+   5,
+   3
+  ],
+  "static_calendar_days": [
+   1,
+   4,
+   11,
+   18,
+   25,
+   31,
+   38,
+   45,
+   53,
+   64,
+   77,
+   91,
+   98,
+   100,
+   105,
+   108
+  ],
+  "known_weekly_distinct_plans": 51,
+  "known_calendar_screening_days": {
+   "mean": 13.58,
+   "min": 7,
+   "max": 18
+  },
+  "stochastic": {
+   "static_weekly": {
+    "mean": 0.9031931268620036,
+    "ci95": [
+     0.8414932715255227,
+     0.9686676378440431
+    ],
+    "infections": 5606.16,
+    "uipd": 14657.89625,
+    "screens": 2145516.0
+   },
+   "static_calendar": {
+    "mean": 0.8890093582565263,
+    "ci95": [
+     0.8258776555919448,
+     0.9567197854775982
+    ],
+    "infections": 5442.2375,
+    "uipd": 14434.51875,
+    "screens": 2145516.0
+   },
+   "known_weekly": {
+    "mean": 0.8796311635011811,
+    "ci95": [
+     0.8143443539143305,
+     0.948229582249378
+    ],
+    "infections": 5502.6075,
+    "uipd": 14560.954375,
+    "screens": 2034801.740625
+   },
+   "known_calendar": {
+    "mean": 0.8678105250559369,
+    "ci95": [
+     0.8033338891040315,
+     0.934363857254275
+    ],
+    "infections": 5394.653125,
+    "uipd": 14202.625,
+    "screens": 2042957.815
+   }
+  },
+  "contrasts_vs_static_weekly": {
+   "static_calendar": {
+    "diff": -0.014183768605477244,
+    "ci95": [
+     -0.018195505795761242,
+     -0.010232862876473884
+    ]
+   },
+   "known_weekly": {
+    "diff": -0.02356196336082246,
+    "ci95": [
+     -0.02950148893118348,
+     -0.018127093951010798
+    ]
+   },
+   "known_calendar": {
+    "diff": -0.03538260180606644,
+    "ci95": [
+     -0.040870576440653644,
+     -0.03035999487740477
+    ]
+   }
+  },
+  "search_check": {
+   "n_scenarios": 20,
+   "n_random_starts": 5,
+   "share_improved": 0.0,
+   "mean_improvement": 0.0,
+   "max_improvement": 0.0
+  },
+  "seconds": 254.384907245636
+ }
+}

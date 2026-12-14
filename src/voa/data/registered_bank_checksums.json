@@ -1,0 +1,13 @@
+{
+  "note": "Integer hashes are exact. Float sums may differ in the last digits across platforms (sin/cos rounding), so tests compare them with a relative tolerance.",
+  "cadence": {
+    "training": {"initial_state": "9a504d3361d5be93", "capacity": "d1483b2052700b69", "network_edges": "b393978842a0fa3d", "beta_sum": 561.408322, "xi_sum_e6": 207932.680137, "raw_influence_sum": 0.0, "coupling_sum": 0.0},
+    "validation": {"initial_state": "e549ae291bcd3614", "capacity": "d1483b2052700b69", "network_edges": "b393978842a0fa3d", "beta_sum": 498.949378, "xi_sum_e6": 222116.822453, "raw_influence_sum": 0.0, "coupling_sum": 0.0},
+    "test": {"initial_state": "5472e817d23da6a3", "capacity": "ea68533c26c20988", "network_edges": "67042dfda5683aea", "beta_sum": 2628.750244, "xi_sum_e6": 1234051.194665, "raw_influence_sum": 0.0, "coupling_sum": 0.0}
+  },
+  "allocation": {
+    "training": {"initial_state": "a7228a473e3d504f", "capacity": "a74c01944d1d5e81", "network_edges": "d1fa3b4a34a60daa", "beta_sum": 10747.79252, "xi_sum_e6": 5236948.613866, "raw_influence_sum": 1907.361868, "coupling_sum": 57.886461389},
+    "validation": {"initial_state": "3d31e514ba191e6a", "capacity": "96559280b512e90c", "network_edges": "ae78373d9652f4fb", "beta_sum": 5391.344523, "xi_sum_e6": 2194032.185901, "raw_influence_sum": 1024.258795, "coupling_sum": 30.124100302},
+    "test": {"initial_state": "b55208e3c40f49fc", "capacity": "d0507fd3b8dedd6b", "network_edges": "8da43959dce083bc", "beta_sum": 26880.186144, "xi_sum_e6": 11983836.506355, "raw_influence_sum": 4905.655842, "coupling_sum": 156.594327398}
+  }
+}

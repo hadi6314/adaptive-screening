@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\centering
+\caption{Threshold rules against the best fixed calendar across spend, over the 64 settings of the regime map}
+\label{tab:rules-spend}
+\footnotesize
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{R{1.3cm} *{5}{Y}}
+\toprule
+ & & \multicolumn{2}{c}{Rule vs fixed calendar: ahead / behind} & \multicolumn{2}{c}{Re-tuned minus Stage~1 rule} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Tests per person & Settings reached (re-tuned / Stage~1) & Re-tuned family & Stage~1 family & Median per 1,000 & Ahead / behind \\
+\midrule
+4 & 50 / 50 & 0 / 38 & 0 / 39 & 0.0 & 6 / 1 \\
+6 & 61 / 61 & 10 / 43 & 2 / 45 & 18.1 & 36 / 0 \\
+8 & 64 / 62 & 20 / 32 & 7 / 42 & 31.3 & 53 / 0 \\
+12 & 64 / 63 & 31 / 15 & 12 / 41 & 8.4 & 54 / 0 \\
+16 & 64 / 64 & 30 / 14 & 16 / 27 & 1.1 & 57 / 0 \\
+20 & 64 / 64 & 26 / 15 & 20 / 27 & 0.3 & 50 / 0 \\
+24 & 64 / 64 & 20 / 20 & 20 / 19 & 0.0 & 14 / 3 \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Ahead or behind: the 95\% interval of the gain lies above or below zero (2,000 resamples of the 100 test scenarios). Settings reached: those where the family's frontier reaches the spend. The Stage~1 family is the original grid of 1,024 rules; the re-tuned family (3,840 rules) adds sentinel fallbacks and gentler escalation ladders (Section~\ref{sec:rules}). Population 178,793.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

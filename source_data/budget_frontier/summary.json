@@ -1,0 +1,327 @@
+{
+ "files_changed": [
+  "allocation_equal_spend.csv",
+  "allocation_map_estimates.npz",
+  "capacity_preseason/allocation_equal_spend.csv",
+  "capacity_preseason/allocation_map_estimates.npz",
+  "capacity_preseason/comparison.csv",
+  "capacity_preseason/part3/fresh_equal_spend.csv",
+  "capacity_preseason/part3/fresh_primary.csv",
+  "capacity_preseason/part3/fresh_support.csv",
+  "capacity_preseason/part3/menu_decomposition.csv",
+  "capacity_preseason/part3/menu_equal_spend.csv",
+  "capacity_preseason/part3/stage1_full_budget.csv",
+  "capacity_preseason/stage2_allocation/rl_equal_spend.csv",
+  "capacity_preseason/stage2_allocation/rl_oracle_check.csv",
+  "capacity_preseason/stage2_refined_sensitivity.csv",
+  "capacity_preseason/stage2_season_spend.csv",
+  "part3/day14_trained_allocation.csv",
+  "part3/fresh_equal_spend.csv",
+  "part3/fresh_primary.csv",
+  "part3/fresh_support.csv",
+  "part3/menu_decomposition.csv",
+  "part3/menu_equal_spend.csv",
+  "part3/stage1_full_budget.csv",
+  "part4/part4_capacity_equal_spend.csv",
+  "part4/part4_capacity_primary.csv",
+  "regime_map_equal_spend.csv",
+  "regime_map_estimates.npz",
+  "stage1_checks.json",
+  "stage2_allocation/rl_equal_spend.csv",
+  "stage2_allocation/rl_map.csv",
+  "stage2_allocation/rl_oracle_check.csv",
+  "stage2_refined_sensitivity.csv",
+  "stage2_season_spend.csv"
+ ],
+ "readings_changed": 1332,
+ "single_site_readings_changed": 0,
+ "county_spend_levels_changed": [
+  "full budget"
+ ],
+ "part3_primary_changed": [
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned gain over fixed",
+   "registered": 22.0616,
+   "eq2": 21.8854,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": 0.433178,
+   "eq2": 0.429718,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over calendar-only",
+   "registered": 23.908,
+   "eq2": 24.4032,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over volume-only",
+   "registered": 22.3755,
+   "eq2": 22.1993,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned gain over fixed",
+   "registered": 13.7298,
+   "eq2": 13.7745,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": 0.192339,
+   "eq2": 0.192845,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over calendar-only",
+   "registered": NaN,
+   "eq2": 13.4372,
+   "registered_reading": "not made",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over volume-only",
+   "registered": NaN,
+   "eq2": 13.4372,
+   "registered_reading": "not made",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "controls' reading",
+   "registered": NaN,
+   "eq2": NaN,
+   "registered_reading": "not read (a comparison is not made or has no interval)",
+   "eq2_reading": "information, including the reports' contents"
+  },
+  {
+   "setting": "wave",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": -0.0131539,
+   "eq2": -0.0131734,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "wave",
+   "spend_level": "full budget",
+   "quantity": "learned lead over calendar-only",
+   "registered": NaN,
+   "eq2": 1.02971,
+   "registered_reading": "not made",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "wave",
+   "spend_level": "full budget",
+   "quantity": "learned lead over volume-only",
+   "registered": NaN,
+   "eq2": 0.97486,
+   "registered_reading": "not made",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "wave",
+   "spend_level": "full budget",
+   "quantity": "controls' reading",
+   "registered": NaN,
+   "eq2": NaN,
+   "registered_reading": "not read (a comparison is not made or has no interval)",
+   "eq2_reading": "no gain over the fixed class shown"
+  },
+  {
+   "setting": "sync",
+   "spend_level": "full budget",
+   "quantity": "learned gain over fixed",
+   "registered": 5.05086,
+   "eq2": 5.05086,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sync",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": 0.389205,
+   "eq2": 0.389205,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "sync",
+   "spend_level": "full budget",
+   "quantity": "learned lead over calendar-only",
+   "registered": 4.75012,
+   "eq2": 4.75012,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  }
+ ],
+ "part4a_primary_changed": [
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned gain over fixed",
+   "registered": -79.5138,
+   "eq2": 19.918,
+   "registered_reading": "no clear difference",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": -1.6111,
+   "eq2": 0.403577,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over calendar-only",
+   "registered": -79.372,
+   "eq2": 20.0598,
+   "registered_reading": "no clear difference",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over volume-only",
+   "registered": -79.2303,
+   "eq2": 20.2015,
+   "registered_reading": "no clear difference",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "independent_half",
+   "spend_level": "full budget",
+   "quantity": "controls' reading",
+   "registered": NaN,
+   "eq2": NaN,
+   "registered_reading": "no gain over the fixed class shown",
+   "eq2_reading": "information, including the reports' contents"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned gain over fixed",
+   "registered": 10.9075,
+   "eq2": 10.6398,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": 0.160502,
+   "eq2": 0.156562,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over calendar-only",
+   "registered": NaN,
+   "eq2": 10.4542,
+   "registered_reading": "not made",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "learned lead over volume-only",
+   "registered": NaN,
+   "eq2": 10.4542,
+   "registered_reading": "not made",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sparse_half",
+   "spend_level": "full budget",
+   "quantity": "controls' reading",
+   "registered": NaN,
+   "eq2": NaN,
+   "registered_reading": "not read (a comparison is not made or has no interval)",
+   "eq2_reading": "information, including the reports' contents"
+  },
+  {
+   "setting": "wave",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": 0.108194,
+   "eq2": 0.107601,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "sync",
+   "spend_level": "full budget",
+   "quantity": "learned gain over fixed",
+   "registered": 4.5561,
+   "eq2": 4.4681,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sync",
+   "spend_level": "full budget",
+   "quantity": "learned share of the ceiling",
+   "registered": 0.420761,
+   "eq2": 0.412634,
+   "registered_reading": "",
+   "eq2_reading": ""
+  },
+  {
+   "setting": "sync",
+   "spend_level": "full budget",
+   "quantity": "learned lead over calendar-only",
+   "registered": 4.75904,
+   "eq2": 4.67104,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  },
+  {
+   "setting": "sync",
+   "spend_level": "full budget",
+   "quantity": "learned lead over volume-only",
+   "registered": 4.75904,
+   "eq2": 4.67104,
+   "registered_reading": "ahead",
+   "eq2_reading": "ahead"
+  }
+ ],
+ "allocation_map_ceiling_mf_max_abs_change": 0.5386400000000009,
+ "regime_map_ceilings_changed": 0,
+ "regime_map_rule_cells_readable_only_under_eq2": 111
+}

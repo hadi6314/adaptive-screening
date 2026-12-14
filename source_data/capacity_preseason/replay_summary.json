@@ -1,0 +1,78 @@
+{
+ "policies": {
+  "calendar / fresh": {
+   "n": 72,
+   "all_reproduced": true,
+   "decisions_changed_median": 0.0,
+   "decisions_changed_max": 0.005625,
+   "d_inf_per_1000_median_abs": 0.0,
+   "d_inf_per_1000_max_abs": 0.2251000000000336,
+   "d_tests_per_person_max_abs": 0.0002692000000000805
+  },
+  "calendar / test": {
+   "n": 72,
+   "all_reproduced": true,
+   "decisions_changed_median": 0.0,
+   "decisions_changed_max": 0.0025,
+   "d_inf_per_1000_median_abs": 0.0,
+   "d_inf_per_1000_max_abs": 0.31609999999998584,
+   "d_tests_per_person_max_abs": 0.0004701999999999762
+  },
+  "learned / fresh": {
+   "n": 72,
+   "all_reproduced": true,
+   "decisions_changed_median": 0.09595702,
+   "decisions_changed_max": 0.6288281,
+   "d_inf_per_1000_median_abs": 0.04345000000000043,
+   "d_inf_per_1000_max_abs": 0.7917000000000063,
+   "d_tests_per_person_max_abs": 0.0021089999999999165
+  },
+  "learned / test": {
+   "n": 72,
+   "all_reproduced": true,
+   "decisions_changed_median": 0.097246115,
+   "decisions_changed_max": 0.6328516,
+   "d_inf_per_1000_median_abs": 0.07084999999998343,
+   "d_inf_per_1000_max_abs": 0.45999999999996044,
+   "d_tests_per_person_max_abs": 0.005614000000000008
+  },
+  "volume / fresh": {
+   "n": 72,
+   "all_reproduced": true,
+   "decisions_changed_median": 0.0,
+   "decisions_changed_max": 0.00625,
+   "d_inf_per_1000_median_abs": 0.0,
+   "d_inf_per_1000_max_abs": 0.24079999999998547,
+   "d_tests_per_person_max_abs": 1.5100000000045632e-05
+  },
+  "volume / test": {
+   "n": 72,
+   "all_reproduced": true,
+   "decisions_changed_median": 0.0,
+   "decisions_changed_max": 0.00578125,
+   "d_inf_per_1000_median_abs": 0.0,
+   "d_inf_per_1000_max_abs": 0.20520000000001648,
+   "d_tests_per_person_max_abs": 0.0009159999999999169
+  }
+ },
+ "rules": {
+  "fresh": {
+   "n": 168,
+   "same_daily_budgets": 79,
+   "checked_registered_scale": 8,
+   "all_checked_reproduced": true,
+   "d_inf_per_1000_median_abs": 0.026999999999999247,
+   "d_inf_per_1000_max_abs": 1.0930000000000106,
+   "d_tests_per_person_max_abs": 0.005677000000000154
+  },
+  "test": {
+   "n": 1050,
+   "same_daily_budgets": 379,
+   "checked_registered_scale": 67,
+   "all_checked_reproduced": true,
+   "d_inf_per_1000_median_abs": 0.07729999999994686,
+   "d_inf_per_1000_max_abs": 1.538700000000004,
+   "d_tests_per_person_max_abs": 0.018537000000000248
+  }
+ }
+}

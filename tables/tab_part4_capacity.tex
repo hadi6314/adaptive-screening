@@ -1,0 +1,65 @@
+\begin{table}[tbp]
+\centering
+\caption{Part~4: county policies retrained with the capacity scale known before the season, on fresh scenarios}
+\label{tab:part4-capacity}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{0.95cm} R{0.65cm} R{1.05cm} *{6}{Y} L{0.45cm}}
+\toprule
+Spend & Tests & Learned spent & Ceiling & Learned policy's gain & Share of the ceiling & Learned minus calendar-only & Learned minus volume-only & Registered policies, replayed: gain & \\
+\midrule
+\multicolumn{10}{l}{\textit{Independent, half budget}} \\
+25\% & 0.25 & 0.24 & 22.5 & 5.6 & 25\% & 5.6 & 5.5 & 6.0 &  \\
+ &  &  & \ivl{[21.2, 23.8]} & \ivl{[5.1, 6.1]} & \ivl{[23, 27]} & \ivl{[5.1, 6.1]} & \ivl{[5.0, 6.0]} & \ivl{[5.4, 6.5]} &  \\[1pt]
+50\% & 0.50 & 0.49 & 34.4 & 11.2 & 33\% & 11.2 & 11.0 & 11.9 & \textit{a} \\
+ &  &  & \ivl{[31.8, 37.0]} & \ivl{[10.1, 12.2]} & \ivl{[30, 36]} & \ivl{[10.1, 12.3]} & \ivl{[10.0, 12.0]} & \ivl{[10.8, 13.0]} &  \\[1pt]
+75\% & 0.74 & 0.73 & 43.9 & 16.8 & 38\% & 16.8 & 16.5 & 17.9 &  \\
+ &  &  & \ivl{[40.5, 47.3]} & \ivl{[15.2, 18.3]} & \ivl{[35, 42]} & \ivl{[15.2, 18.4]} & \ivl{[15.0, 18.0]} & \ivl{[16.2, 19.5]} &  \\[1pt]
+Full & 0.99 & 0.98\textsuperscript{\dag} & 49.4 & $-$79.5 & $-$161\% & $-$79.4 & $-$79.2 & 19.5 & \textit{c} \\
+ &  &  & \ivl{[45.5, 53.1]} & \ivl{[$-$257.6, 59.7]} & \ivl{[$-$521, 121]} & \ivl{[$-$257.6, 59.6]} & \ivl{[$-$257.3, 59.8]} & \ivl{[16.6, 22.3]} &  \\[1pt]
+\textit{Eq.~(2)} &  & 0.99 & 49.4 & 19.9 & 40\% & 20.1 & 20.2 & 19.5 & \textit{a} \\
+ &  &  & \ivl{[45.5, 53.1]} & \ivl{[17.2, 22.5]} & \ivl{[37, 43]} & \ivl{[17.2, 22.9]} & \ivl{[17.5, 22.9]} & \ivl{[16.6, 22.3]} &  \\[1pt]
+\addlinespace[2pt]
+\multicolumn{10}{l}{\textit{Sparse links, half budget}} \\
+25\% & 0.25 & 0.24 & 65.0 & 2.9 & 4\% & 4.2 & 3.8 & $-$1.3 &  \\
+ &  &  & \ivl{[58.7, 72.3]} & \ivl{[$-$0.4, 6.4]} & \ivl{[$-$1, 9]} & \ivl{[1.9, 6.7]} & \ivl{[1.3, 6.3]} & \ivl{[$-$3.5, 1.0]} &  \\[1pt]
+50\% & 0.50 & 0.49 & 71.1 & 8.2 & 12\% & 9.0 & 7.4 & 6.2 & \textit{a} \\
+ &  &  & \ivl{[64.7, 78.3]} & \ivl{[5.2, 11.5]} & \ivl{[8, 16]} & \ivl{[6.4, 11.6]} & \ivl{[4.6, 10.5]} & \ivl{[3.3, 9.2]} &  \\[1pt]
+75\% & 0.74 & 0.74 & 74.4 & 13.9 & 19\% & 13.3 & 14.8 & 14.5 &  \\
+ &  &  & \ivl{[67.8, 81.5]} & \ivl{[10.6, 17.1]} & \ivl{[15, 22]} & \ivl{[10.2, 16.4]} & \ivl{[11.6, 18.1]} & \ivl{[11.0, 18.0]} &  \\[1pt]
+Full & 0.99 & 0.99\textsuperscript{\dag} & 68.0 & 10.9 & 16\% & -- & -- & 11.9 & \textit{b} \\
+ &  &  & \ivl{[62.1, 74.2]} & \ivl{[7.7, 14.1]} & \ivl{[12, 20]} &  &  & \ivl{[8.4, 15.5]} &  \\[1pt]
+\textit{Eq.~(2)} &  & 0.99 & 68.0 & 10.6 & 16\% & 10.5 & 10.5 & 11.9 & \textit{a} \\
+ &  &  & \ivl{[62.1, 74.2]} & \ivl{[7.6, 13.8]} & \ivl{[11, 20]} & \ivl{[7.2, 13.8]} & \ivl{[7.2, 13.8]} & \ivl{[8.4, 15.5]} &  \\[1pt]
+\addlinespace[2pt]
+\multicolumn{10}{l}{\textit{Travelling wave}} \\
+25\% & 0.49 & 0.47 & 43.5 & 26.0 & 60\% & 26.7 & 26.7 & 25.7 &  \\
+ &  &  & \ivl{[37.2, 49.7]} & \ivl{[21.4, 30.8]} & \ivl{[51, 70]} & \ivl{[22.1, 31.6]} & \ivl{[22.0, 31.7]} & \ivl{[20.8, 30.8]} &  \\[1pt]
+50\% & 0.99 & 0.93 & 50.2 & 27.1 & 54\% & 28.6 & 28.6 & 25.4 & \textit{a} \\
+ &  &  & \ivl{[44.0, 56.6]} & \ivl{[22.5, 31.9]} & \ivl{[48, 60]} & \ivl{[23.9, 33.5]} & \ivl{[23.9, 33.5]} & \ivl{[20.9, 29.9]} &  \\[1pt]
+75\% & 1.48 & 1.43 & 36.0 & 17.3 & 48\% & 18.1 & 18.1 & 17.8 &  \\
+ &  &  & \ivl{[30.1, 42.5]} & \ivl{[14.3, 20.5]} & \ivl{[43, 53]} & \ivl{[14.7, 21.6]} & \ivl{[14.7, 21.7]} & \ivl{[14.8, 21.1]} &  \\[1pt]
+Full & 1.98 & 1.98 & 15.1 & 1.6 & 11\% & 2.5 & 2.3 & 0.5 & \textit{a} \\
+ &  &  & \ivl{[10.6, 20.2]} & \ivl{[0.6, 2.8]} & \ivl{[5, 16]} & \ivl{[1.1, 3.9]} & \ivl{[1.0, 3.8]} & \ivl{[$-$0.5, 1.7]} &  \\[1pt]
+\textit{Eq.~(2)} &  & 1.98 & 15.1 & 1.6 & 11\% & 2.5 & 2.3 & 0.5 & \textit{a} \\
+ &  &  & \ivl{[10.7, 20.1]} & \ivl{[0.6, 2.8]} & \ivl{[5, 16]} & \ivl{[1.1, 3.9]} & \ivl{[1.0, 3.8]} & \ivl{[$-$0.5, 1.7]} &  \\[1pt]
+\addlinespace[2pt]
+\multicolumn{10}{l}{\textit{Synchronized}} \\
+25\% & 0.49 & 0.48 & 43.1 & 10.3 & 24\% & 11.3 & 11.8 & 10.5 &  \\
+ &  &  & \ivl{[36.2, 50.9]} & \ivl{[8.4, 12.3]} & \ivl{[18, 32]} & \ivl{[9.4, 13.3]} & \ivl{[9.9, 13.9]} & \ivl{[8.9, 12.3]} &  \\[1pt]
+50\% & 0.99 & 0.98 & 45.4 & 21.7 & 48\% & 22.5 & 22.8 & 21.4 & \textit{a} \\
+ &  &  & \ivl{[40.6, 50.2]} & \ivl{[16.6, 27.2]} & \ivl{[37, 60]} & \ivl{[17.4, 28.0]} & \ivl{[17.5, 28.3]} & \ivl{[16.6, 26.6]} &  \\[1pt]
+75\% & 1.48 & 1.46\textsuperscript{\dag} & 23.7 & 17.2 & 73\% & 17.6 & 17.6 & 17.4 &  \\
+ &  &  & \ivl{[19.7, 27.4]} & \ivl{[14.9, 19.5]} & \ivl{[63, 85]} & \ivl{[15.5, 19.8]} & \ivl{[15.5, 19.8]} & \ivl{[13.6, 21.1]} &  \\[1pt]
+Full & 1.79 & 1.78\textsuperscript{\dag} & 10.8 & 4.6 & 42\% & 4.8 & 4.8 & -- & \textit{a} \\
+ &  &  & \ivl{[9.0, 12.6]} & \ivl{[3.7, 5.4]} & \ivl{[35, 51]} & \ivl{[3.9, 5.6]} & \ivl{[3.9, 5.6]} &  &  \\[1pt]
+\textit{Eq.~(2)} &  & 1.78 & 10.8 & 4.5 & 41\% & 4.7 & 4.7 & 4.5 & \textit{a} \\
+ &  &  & \ivl{[9.0, 12.6]} & \ivl{[3.2, 5.3]} & \ivl{[34, 46]} & \ivl{[3.4, 5.5]} & \ivl{[3.4, 5.5]} & \ivl{[3.1, 5.8]} &  \\[1pt]
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item Infections averted per 1,000 people on Part~4's 100 fresh scenarios per setting (16 replicates each), against the fixed county schedule at the same average spend, read as in Table~\ref{tab:fresh}: each class plays the mixture of two prices that its frontier on Stage~1's test bank plays at the spend, its infections moved to the spend along that segment; second line: 95\% intervals from 2,000 paired resamples of the fresh scenarios. Learned and controls: retrained as registered, but with the day's capacity scaled by the largest daily capacity the season's design can draw, known before the season; validation-selected seed at each price. Registered policies, replayed: the registered networks, frozen, played with the same scale on the same scenarios, with their registered mixtures. Learned spent: the learned mixture's average tests per person on the fresh scenarios; \textsuperscript{\dag}~its policies do not bracket the spend, so the move extrapolates. Primary spends: 50\% of capacity and the full budget; reading there: \textit{a}, ahead of the fixed class and both controls, information including the reports' contents; \textit{b}, not read, a control's frontier does not reach the spend; \textit{c}, no gain over the fixed class shown. --: not compared. Shares are ratios to a ceiling on another menu, not shares of a bound. \textit{Eq.~(2)}: the same spend read as Equation~\eqref{eq:frontier} defines the frontier, given where it differs (Section~\ref{sec:frontiers}, Appendix Table~\ref{tab:budget-frontier}): every class's frontier is flat beyond its fewest infections, and a mixture that spends less than the target there is not moved; at the other spends the two readings agree.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

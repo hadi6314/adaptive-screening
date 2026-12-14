@@ -1,0 +1,11 @@
+point,price_per_test,tests_per_person_at_price_fixed,calendar_class,scenarios_searched,share_of_scenarios_improved,mean_priced_loss_reduction_per_1000,max_priced_loss_reduction_per_1000,ceiling_per_1000_at_16_tests,seconds
+p000,0.0016,14.82,fixed (one calendar for all scenarios),1,0.0,0.0,0.0,1.653,47.127289
+p000,0.0016,14.82,scenario known in advance,20,0.2,0.012168,0.110342,1.653,45.563464
+p006,0.0128,15.6,fixed (one calendar for all scenarios),1,0.0,0.0,0.0,15.607,54.167557
+p006,0.0128,15.6,scenario known in advance,20,0.25,0.047177,0.872175,15.607,39.145296
+p011,0.0032,15.79,fixed (one calendar for all scenarios),1,1.0,0.005458,0.005458,8.697,49.00637
+p011,0.0032,15.79,scenario known in advance,20,0.1,0.011695,0.178561,8.697,92.747259
+p014,0.0032,14.63,fixed (one calendar for all scenarios),1,1.0,0.057135,0.057135,9.608,50.318979
+p014,0.0032,14.63,scenario known in advance,20,0.25,0.025396,0.415724,9.608,46.901494
+p028,0.0128,14.5,fixed (one calendar for all scenarios),1,1.0,0.076098,0.076098,33.226,247.943157
+p028,0.0128,14.5,scenario known in advance,20,0.3,0.033103,0.228506,33.226,207.899108

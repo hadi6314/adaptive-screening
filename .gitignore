@@ -1,0 +1,13 @@
+# unpacked raw outputs and rebuild scratch
+raw_inputs/json/
+build/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+# editors and OS
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,40 @@
+\begin{table}[tbp]
+\centering
+\caption{Single-site lotteries fixed in advance on Part~3's fresh scenarios and played on new seasons, scored without adjustment (exploratory, after the fourth review)}
+\label{tab:deployed}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{2.6cm} R{0.9cm} R{1.1cm} R{1.2cm} *{3}{Y}}
+\toprule
+Setting & Target & Fixed spent & Learned spent & Learned minus fixed, tests & Learned policy's raw gain & Raw gain, learned at 95\% of the target \\
+\midrule
+Base setting & 4 & 4.01 & 3.70 & $-$0.31 & 33.7 & 27.2 \\
+ &  &  &  & \ivl{[$-$0.54, $-$0.08]} & \ivl{[20.7, 47.1]} & \ivl{[14.3, 40.5]} \\[1pt]
+ & 6 & 6.01 & 5.61 & $-$0.40 & 9.7 & 5.1 \\
+ &  &  &  & \ivl{[$-$0.68, $-$0.12]} & \ivl{[4.6, 15.1]} & \ivl{[0.1, 10.4]} \\[1pt]
+ & 8 & 8.01 & 7.53 & $-$0.48 & 4.0 & 0.8 \\
+ &  &  &  & \ivl{[$-$0.82, $-$0.14]} & \ivl{[1.3, 6.8]} & \ivl{[$-$1.9, 3.6]} \\[1pt]
+Results after 4 days & 8 & 8.04 & 7.18 & $-$0.86 & 74.2 & 58.6 \\
+ &  &  &  & \ivl{[$-$1.45, $-$0.24]} & \ivl{[58.7, 91.2]} & \ivl{[44.6, 73.5]} \\[1pt]
+ & 12 & 12.05 & 10.80 & $-$1.26 & 38.0 & 27.5 \\
+ &  &  &  & \ivl{[$-$2.05, $-$0.44]} & \ivl{[23.5, 53.4]} & \ivl{[13.5, 42.3]} \\[1pt]
+ & 16 & 16.06 & 14.54 & $-$1.52 & 17.8 & 11.1 \\
+ &  &  &  & \ivl{[$-$2.48, $-$0.52]} & \ivl{[9.2, 26.6]} & \ivl{[2.9, 19.5]} \\[1pt]
+Test sensitivity 0.5 & 4 & 4.01 & 3.58 & $-$0.44 & 57.9 & 42.3 \\
+ &  &  &  & \ivl{[$-$0.74, $-$0.11]} & \ivl{[41.5, 75.9]} & \ivl{[27.2, 58.8]} \\[1pt]
+ & 6 & 6.02 & 5.41 & $-$0.61 & 49.8 & 39.9 \\
+ &  &  &  & \ivl{[$-$1.05, $-$0.17]} & \ivl{[30.1, 71.0]} & \ivl{[20.4, 60.5]} \\[1pt]
+ & 8 & 8.02 & 7.33 & $-$0.70 & 34.6 & 28.1 \\
+ &  &  &  & \ivl{[$-$1.20, $-$0.20]} & \ivl{[21.4, 48.6]} & \ivl{[15.1, 41.9]} \\[1pt]
+Transmission $\pm$90\% & 6 & 6.03 & 5.31 & $-$0.72 & 172.3 & 157.2 \\
+ &  &  &  & \ivl{[$-$1.26, $-$0.15]} & \ivl{[149.5, 196.9]} & \ivl{[136.1, 180.0]} \\[1pt]
+ & 8 & 8.04 & 7.07 & $-$0.97 & 105.6 & 102.7 \\
+ &  &  &  & \ivl{[$-$1.63, $-$0.29]} & \ivl{[89.3, 123.2]} & \ivl{[86.6, 120.0]} \\[1pt]
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item Each class plays a lottery between two of its policies across seasons, fixed on Part~3's fresh scenarios (100 per setting, 16 replicates each, already scored) as the fewest simulated infections at a mean spend of at most the target (Equation~\eqref{eq:frontier} on that bank's means): the fixed calendars at the registered prices and the learned policies chosen on validation, one per price, with a season without screening open to both. Played on 200 new seasons per setting, from a master seed that no other bank uses (10,000,000), 16 times each with common random numbers; spent: average tests per person; gains: infections per 1,000 that the fixed lottery leaves beyond the learned one, with no move to the target. Last column: the learned lottery fitted to 95\% of the target, the fixed one to the target. The learned lotteries put no weight on a season without screening, except 3\% at 95\% of the target with transmission $\pm90\%$ at 6 tests. 95\% intervals: 2,000 paired resamples of the new seasons, the lotteries held fixed; pointwise, conditional on the policies and their calibration.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

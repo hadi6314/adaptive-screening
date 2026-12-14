@@ -1,0 +1,3 @@
+regime,policy,mean_balanced_loss,ci95_low,ci95_high,scenarios,replicates,seed
+school_1000,perfect monitoring (screen whenever anyone is infectious),0.47520,0.43810,0.51515,100,16,20261204
+school_1000_wide_surge,perfect monitoring (screen whenever anyone is infectious),0.49185,0.46542,0.51754,100,16,20261204

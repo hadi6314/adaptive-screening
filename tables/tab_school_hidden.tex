@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\centering
+\caption{School size: the belief-state relaxation with part of the scenario hidden}
+\label{tab:school-hidden}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{3.6cm} *{5}{Y}}
+\toprule
+ & \multicolumn{2}{c}{School setting} & \multicolumn{3}{c}{Wide transmission range and surges} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+ & Level hidden & Level revealed (same design) & Level hidden (week known) & Week hidden (level known) & Revealed \\
+\midrule
+Best fixed weekly plan & 0.869 & 0.869 & 0.683 & 0.698 & 0.694 \\
+Tuned rule & 0.849 & 0.849 & 0.623 & 0.628 & 0.631 \\
+Calendar per scenario ignoring the hidden part & 0.826 & 0.814 & 0.634 & 0.624 & -- \\
+\textbf{Benchmark (relaxation, inner minima by search)} & 0.739 & 0.749 & 0.375 & 0.479 & 0.507 \\
+Rule minus benchmark & 0.104 [0.095, 0.113] & 0.095 [0.086, 0.104] & 0.240 [0.225, 0.255] & 0.150 [0.141, 0.158] & 0.125 [0.116, 0.133] \\
+Rule's share of (fixed plan minus benchmark) & 20\% & -- & 21\% & 32\% & 33\% \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item Mean balanced loss in the belief model, 100 test scenarios $\times$ 2 paths, 95\% intervals clustered by scenario. Hidden: the transmission level, or the surge week, is uniform on a grid as in the design (six levels; eleven weeks), and the belief is a mixture over these hypotheses. Each benchmark takes every path's inner minimum by local search, so it estimates the relaxation from above and is not a certified bound; with exact minima, the relaxation with part of the scenario hidden would be a valid bound too, and the larger one the tighter.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

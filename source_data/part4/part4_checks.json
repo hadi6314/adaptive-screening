@@ -1,0 +1,651 @@
+{
+ "inputs": {
+  "part4_learned_part-capacity_registered-95edc66d96_20261212T171128Z_1.json": "1175f723a1653bf137ab8fcf995e8a9ed850e4fef0bd2c0de0f6db1ec09e35b3",
+  "part4_learned_part-hard_budget_workers-62_20261212T215242Z.json": "d71058b44408ded0bf9ccd4ff6dd4280bcc498fcd2211e35e538280edc238b59",
+  "a551e067-part4_classes_part-capacity_workers-62_20261212T231948Z.json": "f10a4251550935ef444201129e06d7fe0e82d32b7bd5141fce34a796bda942e3",
+  "963d409d-part4_classes_part-hard_budget_workers-62_20261213T070728Z.json": "b11b41b69e012aabcaa2ea110455cd126dcc2b667f8a1614877da06fbd74e833",
+  "d79a2138-allocation_map_workers-62_20261206T202336Z.json": "f552cfaf7123ecd47a06085ea5cb91781419281970051157e94cb433320ac0b4",
+  "e0fecac4-allocation_map_workers-62_prices-0.001767767-0.003535534-0.007071068-0.01414214-0.02828427-0.05656854-0.1131371-0.2262742-0.4525483-0.9050967_20261209T071024Z.json": "8946259d30918dce34bf1024112a8f312f81967a02f8736fd308506444da9903",
+  "rl_map_settings-allocation_workers-62_20261207T230456Z.json": "8538eb295eeff66927ca4e7182178ddb077d88e1c7ae2f5d42f2d36a1ea273a3"
+ },
+ "complete": {
+  "raw_inputs/json/part4_learned_part-capacity_registered-95edc66d96_20261212T171128Z_1.json": true,
+  "raw_inputs/json/part4_learned_part-hard_budget_workers-62_20261212T215242Z.json": true,
+  "raw_inputs/json/a551e067-part4_classes_part-capacity_workers-62_20261212T231948Z.json": true,
+  "raw_inputs/json/963d409d-part4_classes_part-hard_budget_workers-62_20261213T070728Z.json": true,
+  "raw_inputs/json/d79a2138-allocation_map_workers-62_20261206T202336Z.json": true,
+  "raw_inputs/json/e0fecac4-allocation_map_workers-62_prices-0.001767767-0.003535534-0.007071068-0.01414214-0.02828427-0.05656854-0.1131371-0.2262742-0.4525483-0.9050967_20261209T071024Z.json": true,
+  "raw_inputs/json/rl_map_settings-allocation_workers-62_20261207T230456Z.json": true
+ },
+ "schedules": {
+  "a00 0.00125": true,
+  "a00 0.001767767": true,
+  "a00 0.0025": true,
+  "a00 0.003535534": true,
+  "a00 0.005": true,
+  "a00 0.007071068": true,
+  "a00 0.01": true,
+  "a00 0.01414214": true,
+  "a00 0.02": true,
+  "a00 0.02828427": true,
+  "a00 0.04": true,
+  "a00 0.05656854": true,
+  "a00 0.08": true,
+  "a00 0.1131371": true,
+  "a00 0.16": true,
+  "a00 0.2262742": true,
+  "a00 0.32": true,
+  "a00 0.4525483": true,
+  "a00 0.64": true,
+  "a00 0.9050967": true,
+  "a00 1.28": true,
+  "a03 0.00125": true,
+  "a03 0.001767767": true,
+  "a03 0.0025": true,
+  "a03 0.003535534": true,
+  "a03 0.005": true,
+  "a03 0.007071068": true,
+  "a03 0.01": true,
+  "a03 0.01414214": true,
+  "a03 0.02": true,
+  "a03 0.02828427": true,
+  "a03 0.04": true,
+  "a03 0.05656854": true,
+  "a03 0.08": true,
+  "a03 0.1131371": true,
+  "a03 0.16": true,
+  "a03 0.2262742": true,
+  "a03 0.32": true,
+  "a03 0.4525483": true,
+  "a03 0.64": true,
+  "a03 0.9050967": true,
+  "a03 1.28": true,
+  "a10 0.00125": true,
+  "a10 0.001767767": true,
+  "a10 0.0025": true,
+  "a10 0.003535534": true,
+  "a10 0.005": true,
+  "a10 0.007071068": true,
+  "a10 0.01": true,
+  "a10 0.01414214": true,
+  "a10 0.02": true,
+  "a10 0.02828427": true,
+  "a10 0.04": true,
+  "a10 0.05656854": true,
+  "a10 0.08": true,
+  "a10 0.1131371": true,
+  "a10 0.16": true,
+  "a10 0.2262742": true,
+  "a10 0.32": true,
+  "a10 0.4525483": true,
+  "a10 0.64": true,
+  "a10 0.9050967": true,
+  "a10 1.28": true,
+  "a13 0.00125": true,
+  "a13 0.001767767": true,
+  "a13 0.0025": true,
+  "a13 0.003535534": true,
+  "a13 0.005": true,
+  "a13 0.007071068": true,
+  "a13 0.01": true,
+  "a13 0.01414214": true,
+  "a13 0.02": true,
+  "a13 0.02828427": true,
+  "a13 0.04": true,
+  "a13 0.05656854": true,
+  "a13 0.08": true,
+  "a13 0.1131371": true,
+  "a13 0.16": true,
+  "a13 0.2262742": true,
+  "a13 0.32": true,
+  "a13 0.4525483": true,
+  "a13 0.64": true,
+  "a13 0.9050967": true,
+  "a13 1.28": true
+ },
+ "rules_retuned": {
+  "a00 0.00125": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.001767767": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.0025": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.003535534": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.005": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.007071068": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.01": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.01414214": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.02": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.02828427": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.04": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a00 0.05656854": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a00 0.08": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a00 0.1131371": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a00 0.16": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a00 0.2262742": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a00 0.32": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a00 0.4525483": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a00 0.64": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a00 0.9050967": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a00 1.28": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a03 0.00125": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.001767767": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.0025": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.003535534": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.005": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.007071068": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.01": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.01414214": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.02": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.02828427": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.04": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.05656854": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.08": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.1131371": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.16": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a03 0.2262742": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.32": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.4525483": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.64": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 0.9050967": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a03 1.28": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a10 0.00125": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.001767767": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.0025": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.003535534": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.005": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.007071068": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.01": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.01414214": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.02": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.02828427": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.04": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.05656854": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a10 0.08": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a10 0.1131371": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a10 0.16": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a10 0.2262742": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a10 0.32": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a10 0.4525483": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a10 0.64": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a10 0.9050967": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a10 1.28": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 0.00125": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.001767767": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.0025": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.003535534": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.005": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.007071068": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.01": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.01414214": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.02": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.02828427": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.04": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.05656854": {
+   "hotspot": false,
+   "hotspot_when": true
+  },
+  "a13 0.08": {
+   "hotspot": false,
+   "hotspot_when": false
+  },
+  "a13 0.1131371": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 0.16": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 0.2262742": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 0.32": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 0.4525483": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 0.64": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 0.9050967": {
+   "hotspot": true,
+   "hotspot_when": true
+  },
+  "a13 1.28": {
+   "hotspot": true,
+   "hotspot_when": true
+  }
+ },
+ "season_capacity": {
+  "independent_half": 0.990766562,
+  "sparse_half": 0.9910246319999999,
+  "wave": 1.97915088,
+  "sync": 1.97569335
+ },
+ "within_budget": {
+  "base 4.0 fixed": true,
+  "base 4.0 known": true,
+  "base 4.0 day14": true,
+  "base 4.0 rule": true,
+  "base 4.0 rl validation-selected": true,
+  "base 4.0 rl seed 0": true,
+  "base 4.0 rl seed 1": true,
+  "base 4.0 rl seed 2": true,
+  "base 6.0 fixed": true,
+  "base 6.0 known": true,
+  "base 6.0 day14": true,
+  "base 6.0 rule": true,
+  "base 6.0 rl validation-selected": true,
+  "base 6.0 rl seed 0": true,
+  "base 6.0 rl seed 1": true,
+  "base 6.0 rl seed 2": true,
+  "base 8.0 fixed": true,
+  "base 8.0 known": true,
+  "base 8.0 day14": true,
+  "base 8.0 rule": true,
+  "base 8.0 rl validation-selected": true,
+  "base 8.0 rl seed 0": true,
+  "base 8.0 rl seed 1": true,
+  "base 8.0 rl seed 2": true,
+  "turnaround4 8.0 fixed": true,
+  "turnaround4 8.0 known": true,
+  "turnaround4 8.0 day14": true,
+  "turnaround4 8.0 rule": true,
+  "turnaround4 8.0 rl validation-selected": true,
+  "turnaround4 8.0 rl seed 0": true,
+  "turnaround4 8.0 rl seed 1": true,
+  "turnaround4 8.0 rl seed 2": true,
+  "turnaround4 12.0 fixed": true,
+  "turnaround4 12.0 known": true,
+  "turnaround4 12.0 day14": true,
+  "turnaround4 12.0 rule": true,
+  "turnaround4 12.0 rl validation-selected": true,
+  "turnaround4 12.0 rl seed 0": true,
+  "turnaround4 12.0 rl seed 1": true,
+  "turnaround4 12.0 rl seed 2": true,
+  "turnaround4 16.0 fixed": true,
+  "turnaround4 16.0 known": true,
+  "turnaround4 16.0 day14": true,
+  "turnaround4 16.0 rule": true,
+  "turnaround4 16.0 rl validation-selected": true,
+  "turnaround4 16.0 rl seed 0": true,
+  "turnaround4 16.0 rl seed 1": true,
+  "turnaround4 16.0 rl seed 2": true,
+  "sensitivity05 4.0 fixed": true,
+  "sensitivity05 4.0 known": true,
+  "sensitivity05 4.0 day14": true,
+  "sensitivity05 4.0 rule": true,
+  "sensitivity05 4.0 rl validation-selected": true,
+  "sensitivity05 4.0 rl seed 0": true,
+  "sensitivity05 4.0 rl seed 1": true,
+  "sensitivity05 4.0 rl seed 2": true,
+  "sensitivity05 6.0 fixed": true,
+  "sensitivity05 6.0 known": true,
+  "sensitivity05 6.0 day14": true,
+  "sensitivity05 6.0 rule": true,
+  "sensitivity05 6.0 rl validation-selected": true,
+  "sensitivity05 6.0 rl seed 0": true,
+  "sensitivity05 6.0 rl seed 1": true,
+  "sensitivity05 6.0 rl seed 2": true,
+  "sensitivity05 8.0 fixed": true,
+  "sensitivity05 8.0 known": true,
+  "sensitivity05 8.0 day14": true,
+  "sensitivity05 8.0 rule": true,
+  "sensitivity05 8.0 rl validation-selected": true,
+  "sensitivity05 8.0 rl seed 0": true,
+  "sensitivity05 8.0 rl seed 1": true,
+  "sensitivity05 8.0 rl seed 2": true,
+  "spread09 6.0 fixed": true,
+  "spread09 6.0 known": true,
+  "spread09 6.0 day14": true,
+  "spread09 6.0 rule": true,
+  "spread09 6.0 rl validation-selected": true,
+  "spread09 6.0 rl seed 0": true,
+  "spread09 6.0 rl seed 1": true,
+  "spread09 6.0 rl seed 2": true,
+  "spread09 8.0 fixed": true,
+  "spread09 8.0 known": true,
+  "spread09 8.0 day14": true,
+  "spread09 8.0 rule": true,
+  "spread09 8.0 rl validation-selected": true,
+  "spread09 8.0 rl seed 0": true,
+  "spread09 8.0 rl seed 1": true,
+  "spread09 8.0 rl seed 2": true,
+  "independent_half 0.5 fixed": true,
+  "independent_half 0.5 known": true,
+  "independent_half 0.5 day14": true,
+  "independent_half 0.5 rule": true,
+  "independent_half 0.5 rule_fixed_spend": true,
+  "independent_half 0.5 rl validation-selected": true,
+  "independent_half 0.5 rl seed 0": true,
+  "independent_half 0.5 rl seed 1": true,
+  "independent_half 0.5 rl seed 2": true,
+  "independent_half full fixed": true,
+  "independent_half full known": true,
+  "independent_half full day14": true,
+  "independent_half full rule": true,
+  "independent_half full rule_fixed_spend": true,
+  "independent_half full rl validation-selected": true,
+  "independent_half full rl seed 0": true,
+  "independent_half full rl seed 1": true,
+  "independent_half full rl seed 2": true,
+  "sparse_half 0.5 fixed": true,
+  "sparse_half 0.5 known": true,
+  "sparse_half 0.5 day14": true,
+  "sparse_half 0.5 rule": true,
+  "sparse_half 0.5 rule_fixed_spend": true,
+  "sparse_half 0.5 rl validation-selected": false,
+  "sparse_half 0.5 rl seed 0": false,
+  "sparse_half 0.5 rl seed 1": false,
+  "sparse_half 0.5 rl seed 2": false,
+  "sparse_half full fixed": true,
+  "sparse_half full known": true,
+  "sparse_half full day14": true,
+  "sparse_half full rule": true,
+  "sparse_half full rule_fixed_spend": true,
+  "sparse_half full rl validation-selected": true,
+  "sparse_half full rl seed 0": true,
+  "sparse_half full rl seed 1": true,
+  "sparse_half full rl seed 2": true,
+  "wave 0.5 fixed": true,
+  "wave 0.5 known": true,
+  "wave 0.5 day14": true,
+  "wave 0.5 rule": true,
+  "wave 0.5 rule_fixed_spend": true,
+  "wave 0.5 rl validation-selected": false,
+  "wave 0.5 rl seed 0": false,
+  "wave 0.5 rl seed 1": false,
+  "wave 0.5 rl seed 2": false,
+  "wave full fixed": true,
+  "wave full known": true,
+  "wave full day14": true,
+  "wave full rule": true,
+  "wave full rule_fixed_spend": true,
+  "wave full rl validation-selected": true,
+  "wave full rl seed 0": true,
+  "wave full rl seed 1": true,
+  "wave full rl seed 2": true,
+  "sync 0.5 fixed": true,
+  "sync 0.5 known": true,
+  "sync 0.5 day14": true,
+  "sync 0.5 rule": true,
+  "sync 0.5 rule_fixed_spend": true,
+  "sync 0.5 rl validation-selected": false,
+  "sync 0.5 rl seed 0": false,
+  "sync 0.5 rl seed 1": false,
+  "sync 0.5 rl seed 2": false,
+  "sync full fixed": true,
+  "sync full known": true,
+  "sync full day14": true,
+  "sync full rule": true,
+  "sync full rule_fixed_spend": true,
+  "sync full rl validation-selected": true,
+  "sync full rl seed 0": true,
+  "sync full rl seed 1": true,
+  "sync full rl seed 2": true
+ },
+ "missing": [],
+ "fresh_bank": {
+  "part4_learned_part-capacity_registered-95edc66d96_20261212T171128Z_1.json": {
+   "master_seed": 9000000,
+   "seasons": 100,
+   "simulator_seed": 20261214
+  },
+  "part4_learned_part-hard_budget_workers-62_20261212T215242Z.json": {
+   "master_seed": 9000000,
+   "seasons": 100,
+   "simulator_seed": 20261214
+  },
+  "a551e067-part4_classes_part-capacity_workers-62_20261212T231948Z.json": {
+   "master_seed": 9000000,
+   "seasons": 100,
+   "simulator_seed": 20261214
+  },
+  "963d409d-part4_classes_part-hard_budget_workers-62_20261213T070728Z.json": {
+   "master_seed": 9000000,
+   "seasons": 100,
+   "simulator_seed": 20261214
+  }
+ },
+ "fresh_bank_is_part4s": true,
+ "schedules_mismatches": [],
+ "over_budget": [
+  "sparse_half 0.5 rl seed 0",
+  "sparse_half 0.5 rl seed 1",
+  "sparse_half 0.5 rl seed 2",
+  "sparse_half 0.5 rl validation-selected",
+  "sync 0.5 rl seed 0",
+  "sync 0.5 rl seed 1",
+  "sync 0.5 rl seed 2",
+  "sync 0.5 rl validation-selected",
+  "wave 0.5 rl seed 0",
+  "wave 0.5 rl seed 1",
+  "wave 0.5 rl seed 2",
+  "wave 0.5 rl validation-selected"
+ ]
+}

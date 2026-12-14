@@ -1,0 +1,17 @@
+{
+ "input": {
+  "dfa342a3-day14_trained_workers-62_20261210T191845Z.json": "577f53b87f77428474cfea4580be487acec35bf12b67810405d9ac95fa314f3e"
+ },
+ "regime": {
+  "tasks": 284,
+  "points": 64,
+  "fixed_identical_to_map": "284/284",
+  "insample_identical_to_map": "284/284"
+ },
+ "allocation": {
+  "tasks": 114,
+  "settings": 25,
+  "fixed_identical_to_map": "114/114",
+  "insample_identical_to_map": "114/114"
+ }
+}

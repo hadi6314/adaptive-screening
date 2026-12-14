@@ -1,0 +1,28 @@
+\begin{sidewaystable}
+\centering
+\caption{Oracle check: learned policies told the scenario}
+\label{tab:oracle}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{threeparttable}
+\begin{tabularx}{\textheight}{L{3.6cm} R{1.4cm} L{2.2cm} R{0.8cm} R{1.4cm} *{3}{Y}}
+\toprule
+Setting & Price per test & Policy & Seed & Tests per person & Gain over the fixed policy & Ceiling at that spend & Share of the ceiling \\
+\midrule
+Base setting & 0.0016 & told the scenario & 0 & 14.95 & 1.1 [0.8, 1.7] & 1.6 [1.2, 2.2] & 71\% [63, 80] \\
+Base setting & 0.0016 & reports only & 2 & 14.74 & 0.8 [0.3, 1.4] & 1.7 [1.3, 2.3] & 46\% [26, 61] \\
+Base setting & 0.0128 & told the scenario & 0 & 5.71 & 24.9 [18.0, 34.1] & 25.7 [18.7, 34.7] & 97\% [95, 99] \\
+Base setting & 0.0128 & reports only & 0 & 5.86 & 19.1 [14.5, 27.1] & 21.7 [17.1, 29.6] & 88\% [83, 92] \\
+Results after 4 days & 0.0064 & told the scenario & 2 & 15.16 & 36.4 [29.0, 43.9] & 36.6 [29.2, 44.1] & 99\% [98, 100] \\
+Results after 4 days & 0.0064 & reports only & 2 & 14.49 & 34.0 [27.1, 44.8] & 39.7 [32.7, 50.4] & 86\% [82, 90] \\
+Independent, half budget & 0.0400 & told the scenario & 0 & 0.98 & 24.3 [21.4, 27.2] & 49.7 [46.3, 53.4] & 49\% [44, 53] \\
+Independent, half budget & 0.0400 & reports only & 0 & 0.99 & 18.9 & 49.5 & 38\% \textit{(no interval)} \\
+Travelling wave & 0.0400 & told the scenario & 1 & 1.60 & 15.8 [11.3, 20.0] & 32.9 [26.4, 39.3] & 48\% [38, 58] \\
+Travelling wave & 0.0400 & reports only & 0 & 1.64 & 12.2 [8.5, 16.4] & 30.5 [24.6, 37.3] & 40\% [32, 49] \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item The validation-selected seed of each policy, read at its own spend against the frontiers there; infections per 1,000 people with 95\% intervals. If the policy told the scenario captures less than 80\% of the ceiling, the pre-registration reads the plain policy's shortfall as at least partly a limit of training. No interval: in more than 5\% of resamples a frontier does not reach the spend.
+\end{tablenotes}
+\end{threeparttable}
+\end{sidewaystable}

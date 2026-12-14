@@ -1,0 +1,29 @@
+\begin{table}[tbp]
+\centering
+\caption{The ceiling with a pooled budget, a scenario-wise mean budget and a strict per-season check}
+\label{tab:season-cap}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{L{2.2cm} *{5}{Y} R{3.7cm}}
+\toprule
+Spend & Pooled ceiling per 1,000, median & Scenario-wise budget: ceiling per 1,000, median & Scenario-wise: share kept, median & Scenario-wise: share kept, 10th to 90th percentile & Strict check: share kept, median (10th to 90th) & Base or split \\
+\midrule
+\multicolumn{7}{l}{\textit{A. One site, 64 settings; last column: the base setting, scenario-wise; strict [95\% intervals]}} \\
+4 tests & 76.52 & 32.51 & 45\% & 20\%--97\% & 16\% (4\%--84\%) & 13.02 [9.39, 17.15]; 3.97 [3.15, 4.90] \\
+8 tests & 23.07 & 11.31 & 48\% & 21\%--95\% & 25\% (6\%--99\%) & 2.42 [1.94, 2.97]; 1.44 [1.15, 1.76] \\
+16 tests & 4.84 & 1.66 & 34\% & 18\%--77\% & 30\% (8\%--115\%) & 0.45 [0.37, 0.55]; 0.94 [0.73, 1.16] \\
+32 tests & 0.82 & 0.18 & 21\% & 12\%--77\% & 32\% (3\%--82\%) & 0.08 [0.07, 0.09]; 0.33 [0.26, 0.40] \\
+\addlinespace
+\multicolumn{7}{l}{\textit{B. Ten counties, 25 settings; last column: median share kept, epidemics out of step / in step}} \\
+25\% of capacity & 47.13 & 29.64 & 69\% & 37\%--95\% & -- & 92\% / 43\% \\
+50\% of capacity & 60.85 & 38.00 & 73\% & 55\%--98\% & -- & 95\% / 57\% \\
+75\% of capacity & 45.97 & 42.88 & 93\% & 74\%--104\% & -- & 101\% / 81\% \\
+Full budget & 31.79 & 32.85 & 102\% & 100\%--120\% & -- & 102\% / 109\% \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Mean field, 100 test scenarios per setting. Pooled: the classes compared at equal mean spend over the test scenarios (the paper's main estimand). Scenario-wise mean budget: each class's spend given the scenario, counting a mixture of two policies at its average, is at most the target; the scenario-known class takes in each scenario its best mixture within it, and the fixed class the common mixture of its calendars or schedules with the least mean infections among those within it in every scenario. A season that draws the dearer policy of a mixture spends more than the target, so this is not a hard cap (Section~\ref{sec:results-when}). Strict check: every season within the target, in mean field: the fixed class plays one calendar whose spend is within the target in every scenario, the scenario-known class its best policy within it in each scenario; a diagnostic, not an optimized hard-budget estimate, which the classes' available calendars limit. Across counties it is in the source data but not shown: the map's fixed class has one schedule per price, few of which stay within the target in every scenario, so its shares kept (medians 71 to 113\%, from $-29$ to 226\%) measure that limit more than the value of adapting. Share kept: over the pooled ceiling, per setting; it can exceed 100\% where the restriction costs the fixed class more than the scenario-known class. Out of step: independent, sparsely linked and heterogeneous counties; in step: travelling wave and synchronized. Intervals: 2,000 resamples of the test scenarios, every choice remade in each.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

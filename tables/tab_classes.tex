@@ -1,0 +1,29 @@
+\begin{table}[tbp]
+\centering
+\caption{Policy classes compared}
+\label{tab:classes}
+\footnotesize
+\begin{threeparttable}
+\begin{tabular}{p{0.16\linewidth} p{0.25\linewidth} p{0.25\linewidth} p{0.23\linewidth}}
+\toprule
+Class & What it knows & How it is chosen & Role \\
+\midrule
+Fixed & the design (through training scenarios) & search under mean field on 200 training scenarios, at
+each price & benchmark for every gain \\
+Threshold or hotspot rule & the records so far & best of a family (3,840 threshold or 422 hotspot rules),
+tuned by simulation on the training scenarios at each price & simple adaptive policy \\
+Learned & the records so far & recurrent actor--critic trained by PPO on fresh seasons; checkpoint and seed
+chosen on a validation bank & learned adaptive policy \\
+Day 14 & the scenario, from day 14 on & search under mean field on each test scenario, sharing the first two
+weeks & what two weeks of reports could reveal \\
+Scenario known & the scenario, from day 0 & search under mean field on each test scenario & the ceiling \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Every class is scored on the same 100 test scenarios per setting. Calendars and schedules are also re-run
+in the stochastic simulator (16 replicates per scenario), which scores the rules and the learned policies,
+with common random numbers across classes. At school size the perfect-monitoring policy, which sees the
+infection state, serves as a further reference.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

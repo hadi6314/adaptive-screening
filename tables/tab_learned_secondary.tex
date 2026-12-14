@@ -1,0 +1,31 @@
+\begin{sidewaystable}
+\centering
+\caption{Learned policies: secondary spends}
+\label{tab:learned-secondary}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{threeparttable}
+\begin{tabularx}{\textheight}{L{3.6cm} L{2.2cm} R{1.2cm} *{5}{Y}}
+\toprule
+Setting & Spend & Tests per person & Ceiling & Learned policy's gain & Share of the ceiling & Rule's gain & Learned minus rule \\
+\midrule
+\multicolumn{8}{l}{\textit{Single site, 16 tests per person}} \\
+Base setting &  & 16.00 & 1.7 [1.3, 2.1] & 0.6 [0.2, 1.0] & 37\% [18, 51] & $-$0.3 [$-$0.7, 0.0] & 0.9 [0.8, 1.1] \\
+Transmission $\pm$90\% (control) &  & 16.00 & 8.7 [6.3, 11.2] & 6.1 [4.0, 8.8] & 71\% [62, 80] & 4.2 [2.4, 6.3] & 1.9 [1.5, 2.6] \\
+\addlinespace
+\multicolumn{8}{l}{\textit{Allocation, ten counties}} \\
+Independent, half budget & 25\% of capacity & 0.25 & 22.0 [20.7, 23.3] & 5.9 [5.3, 6.5] & 27\% [25, 29] & $-$0.8 [$-$1.9, 0.3] & 6.7 [5.7, 7.7] \\
+Independent, half budget & 75\% of capacity & 0.74 & 44.6 [41.1, 47.9] & 17.7 [15.8, 19.5] & 40\% [36, 43] & 2.0 [$-$1.0, 4.9] & 15.6 [13.3, 18.0] \\
+Sparse links, half budget & 25\% of capacity & 0.25 & 70.7 [64.3, 77.8] & $-$3.2 [$-$5.2, $-$1.2] & $-$5\% [$-$8, $-$2] & $-$18.3 [$-$21.4, $-$15.2] & 15.1 [12.6, 17.8] \\
+Sparse links, half budget & 75\% of capacity & 0.74 & 74.6 [67.3, 82.6] & 15.3 [11.9, 19.2] & 21\% [17, 24] & $-$13.1 [$-$16.8, $-$9.1] & 28.4 [25.2, 31.8] \\
+Travelling wave & 25\% of capacity & 0.49 & 39.0 [33.0, 44.8] & 25.4 [21.6, 29.0] & 65\% [56, 75] & $-$56.4 [$-$66.3, $-$47.0] & 81.8 [70.2, 94.1] \\
+Travelling wave & 75\% of capacity & 1.48 & 39.9 [32.4, 47.6] & 19.4 [15.9, 22.7] & 49\% [43, 53] & $-$51.8 [$-$64.6, $-$40.0] & 71.3 [57.8, 84.9] \\
+Synchronized & 25\% of capacity & 0.49 & 47.5 [40.6, 52.6] & 9.6 [7.8, 11.4] & 20\% [16, 25] & $-$15.4 [$-$18.7, $-$12.4] & 25.1 [21.7, 28.7] \\
+Synchronized & 75\% of capacity & 1.48 & 23.8 [20.2, 27.0] & 16.7 [13.3, 19.0] & 70\% [61, 74] & $-$22.7 [$-$29.8, $-$16.6] & 39.4 [32.5, 44.8] \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\scriptsize
+\item As Tables~\ref{tab:learned-single} and~\ref{tab:learned-alloc}, at spends that the pre-registration names as secondary. Infections per 1,000 people with 95\% intervals.
+\end{tablenotes}
+\end{threeparttable}
+\end{sidewaystable}
