@@ -1,7 +1,7 @@
-# When does adaptive epidemic screening pay?
+# Estimating the gains from adaptive epidemic screening
 
-Code, data and analysis scripts for the paper *When does adaptive epidemic screening pay? Ceilings, simple rules and
-learned policies at equal testing* (Hadi Moheb-Alizadeh, 2026).
+Code, data and analysis scripts for the paper *Estimating the gains from adaptive epidemic screening at equal testing:
+ceilings, rules and learned policies* (Hadi Moheb-Alizadeh, 2026).
 
 The study asks how much a screening programme can gain by adapting to what it learns during a season, compared with
 the best fixed calendar or schedule **at the same average number of tests**. It computes that gain's ceiling (the gain
@@ -146,7 +146,7 @@ National Center for Education Statistics' 2019–20 Common Core of Data, a publi
 
 ## Citation
 
-Moheb-Alizadeh, H. (2026). When does adaptive epidemic screening pay? Ceilings, simple rules and learned policies at
-equal testing. Manuscript. Code and data: https://github.com/hadi6314/adaptive-screening
+Moheb-Alizadeh, H. (2026). Estimating the gains from adaptive epidemic screening at equal testing: ceilings, rules and
+learned policies. Manuscript. Code and data: https://github.com/hadi6314/adaptive-screening
 
 `CITATION.cff` gives the same in machine-readable form.
